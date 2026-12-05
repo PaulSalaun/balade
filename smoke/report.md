@@ -1,14 +1,12 @@
-# Cloud smoke test report
+# Cloud smoke test 2
 
 | Step | Worked | Detail |
 |---|---|---|
-| 1. pip install edge-tts | yes | exit 0, edge-tts 7.4.2 |
-| 2. edge-tts French speech | no | exit 1; SSLCertVerificationError: certificate verify failed: self-signed certificate in certificate chain (speech.platform.bing.com:443). Same result with SSL_CERT_FILE=/root/.ccr/ca-bundle.crt. Output was a 0-byte test.mp3 (not committed) |
-| 3a. WebSearch | yes | Available. Fact: the waggle dance is a figure-eight dance honeybees use to share food location; run duration encodes distance, angle relative to gravity (sun) encodes direction. Source: https://en.wikipedia.org/wiki/Waggle_dance |
-| 3b. WebFetch on that URL | no | getaddrinfo ENOTFOUND en.wikipedia.org (host not in allowed network domains) |
-| 4a. python3 --version | yes | Python 3.13.18 |
-| 4b. ffmpeg | yes | ffmpeg version 6.1.1-3ubuntu5 |
-| 4c. curl -sI api.github.com | yes | HTTP/1.1 200 Connection Established (proxy tunnel) |
-| 4d. curl -sI speech.platform.bing.com | partial | HTTP/1.1 200 Connection Established (tunnel opens, but TLS verification fails in step 2: proxy MITM cert not trusted by Python/aiohttp) |
+| 1. `pip install edge-tts` | yes | Exit 0, edge-tts 7.4.2 installed. |
+| 2. Append proxy CA to certifi bundle | yes | Exit 0. |
+| 3. Short generation (fr-FR-HenriNeural) | yes | Exit 0, `smoke/test.mp3` is 61,632 bytes, 10.27 s of audio. No SSL error. |
+| 4. Long generation (~2,500 characters) | yes | `/tmp/long.txt` is 2,572 bytes (a few accented characters count as 2 bytes each). Audio is 129.1 s (774,576 bytes). Wall-clock 10.0 s (user 0.26 s). `long.mp3` not committed. |
+| 5. Report written | yes | This file. |
+| 6. Commit and push to `main` | see commit | Commit `Cloud smoke test 2`. |
 
-Wall-clock duration: about 22 seconds (up to report writing).
+Conclusion: appending the sandbox proxy CA to certifi's bundle fixes the SSLCertVerificationError for edge-tts.
