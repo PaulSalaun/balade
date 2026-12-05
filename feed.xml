@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Balade</title>
+    <link>https://paulsalaun.github.io/balade</link>
+    <description>Un livre et une question de science, chaque matin de semaine.</description>
+    <language>fr</language>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Comment les abeilles décident où vivre</title>
+      <description>Henri et Denise suivent un essaim d'abeilles à la recherche d'un nouveau foyer, de la danse frétillante jusqu'à la décision collective.</description>
+      <guid isPermaLink="false">2026-12-05-science</guid>
+      <pubDate>Sat, 05 Dec 2026 05:30:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-05-science.mp3" length="6963501" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Parler à n'importe qui, avec Leil Lowndes</title>
+      <description>Henri et Denise explorent les petites astuces de Leil Lowndes pour engager la conversation, mettre les gens à l'aise et se faire apprécier.</description>
+      <guid isPermaLink="false">2026-12-05-livre</guid>
+      <pubDate>Sat, 05 Dec 2026 05:30:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-05-livre.mp3" length="7059261" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
