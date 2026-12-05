@@ -1,0 +1,9 @@
+[project]
+name = "balade"
+version = "0.1.0"
+description = "Daily two-voice French podcast rendered locally with Qwen3-TTS"
+requires-python = ">=3.13"
+dependencies = [
+    "mlx-audio==0.6.8",
+    "soundfile",
+]

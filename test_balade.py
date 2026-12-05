@@ -9,10 +9,10 @@ import balade
 SCRIPT = """# Les abeilles dansent
 > Comment une abeille indique le chemin des fleurs.
 
-HENRI: Bonjour Denise.
-DENISE: Bonjour Henri !
+PAUL: Bonjour Lola.
+LOLA: Bonjour Paul !
 Tu vas me parler des abeilles ?
-HENRI: Oui : de leur danse.
+PAUL: Oui : de leur danse.
 """
 
 
@@ -21,13 +21,36 @@ class ParseTest(unittest.TestCase):
         title, description, turns = balade.parse(SCRIPT)
         self.assertEqual(title, "Les abeilles dansent")
         self.assertEqual(description, "Comment une abeille indique le chemin des fleurs.")
-        self.assertEqual(turns, [("HENRI", "Bonjour Denise."),
-                                 ("DENISE", "Bonjour Henri ! Tu vas me parler des abeilles ?"),
-                                 ("HENRI", "Oui : de leur danse.")])
+        self.assertEqual(turns, [("PAUL", "Bonjour Lola."),
+                                 ("LOLA", "Bonjour Paul ! Tu vas me parler des abeilles ?"),
+                                 ("PAUL", "Oui : de leur danse.")])
 
     def test_rejects_script_without_dialogue(self):
         with self.assertRaises(ValueError):
             balade.parse("# Titre seul\n")
+
+
+class ChunksTest(unittest.TestCase):
+    def test_keeps_sentences_whole_and_pieces_short(self):
+        text = " ".join(f"Phrase numéro {i} avec quelques mots de plus." for i in range(30))
+        pieces = balade.chunks(text)
+        self.assertEqual(" ".join(pieces), text)
+        self.assertTrue(all(p.endswith(".") and len(p) < balade.CHUNK for p in pieces))
+
+
+class PendingTest(unittest.TestCase):
+    def test_recent_scripts_without_mp3(self):
+        from datetime import date
+        with tempfile.TemporaryDirectory() as tmp:
+            scripts, site = Path(tmp) / "scripts", Path(tmp) / "site"
+            (site / "episodes").mkdir(parents=True)
+            scripts.mkdir()
+            for stem in ("2026-12-01-livre", "2026-12-07-livre", "2026-12-08-livre", "2026-12-08-science"):
+                (scripts / f"{stem}.md").write_text("# t\nPAUL: a\n")
+            (site / "episodes" / "2026-12-07-livre.mp3").write_bytes(b"x")
+            with mock.patch.object(balade, "EPISODES", scripts):
+                names = [p.stem for p in balade.pending(site, date(2026, 12, 7))]
+        self.assertEqual(names, ["2026-12-08-livre", "2026-12-08-science"])
 
 
 class FeedTest(unittest.TestCase):
@@ -37,7 +60,7 @@ class FeedTest(unittest.TestCase):
             scripts.mkdir()
             (site / "episodes").mkdir(parents=True)
             for stem, title in [("2026-12-07-livre", "Livre & idées"), ("2026-12-08-science", "Science")]:
-                (scripts / f"{stem}.md").write_text(f"# {title}\n> Résumé\nHENRI: Salut.\n")
+                (scripts / f"{stem}.md").write_text(f"# {title}\n> Résumé\nPAUL: Salut.\n")
                 (site / "episodes" / f"{stem}.mp3").write_bytes(b"x" * 10)
             with mock.patch.object(balade, "EPISODES", scripts):
                 channel = ET.fromstring(balade.feed(site)).find("channel")

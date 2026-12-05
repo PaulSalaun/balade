@@ -1,11 +1,12 @@
-"""Turn dialogue scripts into mp3 episodes and publish them with an RSS feed on the gh-pages branch."""
-import asyncio
+"""Turn dialogue scripts into mp3 episodes with cloned voices and publish them with an RSS feed on gh-pages."""
 import email.utils
+import re
 import os
 import subprocess
 import sys
 import tempfile
-from datetime import datetime, time
+from datetime import datetime, time, timedelta
+from functools import lru_cache
 from pathlib import Path
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
@@ -13,7 +14,12 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 EPISODES = ROOT / "episodes"
 SITE_URL = "https://paulsalaun.github.io/balade"
-VOICES = {"HENRI": "fr-FR-HenriNeural", "DENISE": "fr-FR-DeniseNeural"}
+VOICES = ROOT / "voices"  # <name>.wav reference recording + <name>.txt exact transcript, never committed
+SPEAKERS = ("PAUL", "LOLA")
+TTS_MODEL = "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit"
+CHUNK = 300  # characters per generation: longer inputs drift or skip words
+CHARS_PER_SECOND = 15  # French speech, to catch takes that run away or come out empty
+TAKES = 3
 KEEP = 20  # episodes kept online: two weeks of weekdays
 TZ = ZoneInfo("Pacific/Auckland")
 
@@ -29,35 +35,62 @@ def parse(script: str) -> tuple[str, str, list[tuple[str, str]]]:
             title = line[2:].strip()
         elif line.startswith("> "):
             description = line[2:].strip()
-        elif (speaker := line.split(":", 1)[0]) in VOICES:
+        elif (speaker := line.split(":", 1)[0]) in SPEAKERS:
             turns.append((speaker, line.split(":", 1)[1].strip()))
         elif turns:
             turns[-1] = (turns[-1][0], f"{turns[-1][1]} {line}")
     if not title or not turns:
-        raise ValueError("script needs a '# title' line and at least one 'HENRI:' or 'DENISE:' line")
+        raise ValueError("script needs a '# title' line and at least one 'PAUL:' or 'LOLA:' line")
     return title, description, turns
 
 
-async def _speak(turns: list[tuple[str, str]], folder: Path) -> list[Path]:
-    import edge_tts
+def chunks(text: str) -> list[str]:
+    """Split on sentence ends into pieces of at most about CHUNK characters."""
+    pieces = []
+    for sentence in re.split(r"(?<=[.!?…])\s+", text):
+        if pieces and len(pieces[-1]) + len(sentence) < CHUNK:
+            pieces[-1] = f"{pieces[-1]} {sentence}"
+        else:
+            pieces.append(sentence)
+    return pieces
 
-    parts = []
-    for i, (speaker, text) in enumerate(turns):
-        part = folder / f"{i:04d}.mp3"
-        await edge_tts.Communicate(text, VOICES[speaker]).save(str(part))
-        parts.append(part)
-    return parts
+
+@lru_cache
+def _model():
+    from mlx_audio.tts.utils import load_model
+
+    return load_model(TTS_MODEL)
+
+
+def _say(text: str, speaker: str):
+    import numpy as np
+
+    name = speaker.lower()
+    expected = len(text) / CHARS_PER_SECOND
+    for _ in range(TAKES):
+        audio = np.concatenate([np.asarray(r.audio) for r in _model().generate(
+            text, ref_audio=str(VOICES / f"{name}.wav"), ref_text=(VOICES / f"{name}.txt").read_text().strip(),
+            lang_code="french")])
+        if 0.4 * expected < len(audio) / _model().sample_rate < 2.5 * expected:
+            return audio
+    return audio  # shortcut: keeps the last odd take, add a Whisper check if listeners hear skips
 
 
 def render(script: Path, out: Path) -> None:
+    import numpy as np
+    import soundfile
+
     _, _, turns = parse(script.read_text())
+    rate = _model().sample_rate
+    gap = np.zeros(int(0.25 * rate), dtype=np.float32)
+    audio = np.concatenate([part for speaker, text in turns for piece in chunks(text)
+                            for part in (_say(piece, speaker).astype(np.float32), gap)])
     with tempfile.TemporaryDirectory() as tmp:
-        parts = asyncio.run(_speak(turns, Path(tmp)))
-        playlist = Path(tmp) / "list.txt"
-        playlist.write_text("".join(f"file '{p}'\n" for p in parts))
+        wav = Path(tmp) / "episode.wav"
+        soundfile.write(wav, audio, rate)
         out.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
-                        "-i", str(playlist), "-c", "copy", str(out)], check=True)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-ac", "1", "-b:a", "64k", str(out)],
+                       check=True)
 
 
 def feed(site: Path) -> str:
@@ -65,7 +98,9 @@ def feed(site: Path) -> str:
     items = []
     for mp3 in sorted((site / "episodes").glob("*.mp3"), reverse=True):
         title, description, _ = parse((EPISODES / f"{mp3.stem}.md").read_text())
-        published = datetime.combine(datetime.strptime(mp3.stem[:10], "%Y-%m-%d").date(), time(5, 30), TZ)
+        # Out the evening before; the morning book is the newest so apps list it on top.
+        hour = time(21, 0) if mp3.stem.endswith("science") else time(21, 1)
+        published = datetime.combine(datetime.strptime(mp3.stem[:10], "%Y-%m-%d").date(), hour, TZ) - timedelta(days=1)
         url = f"{SITE_URL}/episodes/{mp3.name}"
         items.append(f"""    <item>
       <title>{escape(title)}</title>
@@ -94,13 +129,25 @@ def git(*args: str, **env: str) -> str:
                           env={**os.environ, **env}).stdout.strip()
 
 
+def pending(site: Path, today) -> list[Path]:
+    """Recent scripts that have no mp3 online yet."""
+    return [s for s in sorted(EPISODES.glob("*.md"))
+            if s.stem[:10] >= str(today - timedelta(days=2)) and not (site / "episodes" / f"{s.stem}.mp3").exists()]
+
+
 def publish(scripts: list[Path]) -> None:
-    """Render scripts into the current gh-pages content, keep the newest episodes, force-push one fresh commit."""
+    """Render scripts (or every pending one) into the gh-pages content, keep the newest, force-push one commit."""
+    git("pull", "-q", "--ff-only")
     with tempfile.TemporaryDirectory() as tmp:
         site = Path(tmp)
         if subprocess.run(["git", "fetch", "origin", "gh-pages"], cwd=ROOT).returncode == 0:
             subprocess.run(f"git archive FETCH_HEAD | tar -x -C {tmp}", shell=True, cwd=ROOT, check=True)
+        scripts = scripts or pending(site, datetime.now(TZ).date())
+        if not scripts:
+            print("nothing to render")
+            return
         for script in scripts:
+            print(f"rendering {script.name}", flush=True)
             render(script, site / "episodes" / f"{script.stem}.mp3")
         for old in sorted((site / "episodes").glob("*.mp3"), reverse=True)[KEEP:]:
             old.unlink()
@@ -116,6 +163,6 @@ def publish(scripts: list[Path]) -> None:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 3 or sys.argv[1] != "publish":
-        sys.exit("usage: python3 balade.py publish episodes/<date>-<kind>.md [...]")
+    if len(sys.argv) < 2 or sys.argv[1] != "publish":
+        sys.exit("usage: balade.py publish [episodes/<date>-<kind>.md ...]  (no script: every pending one)")
     publish([Path(p).resolve() for p in sys.argv[2:]])
