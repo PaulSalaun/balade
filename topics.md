@@ -1,0 +1,204 @@
+# Topics
+
+One per weekday, top to bottom. The daily run checks each line it uses.
+
+- [ ] Comment les abeilles communiquent et décident où vivre
+- [ ] Pourquoi on attrape des coups de soleil
+- [ ] D'où vient le goût des fruits et pourquoi ils mûrissent
+- [ ] Pourquoi le ciel est bleu et le coucher de soleil orange
+- [ ] Comment fonctionne la mémoire
+- [ ] Pourquoi on rêve
+- [ ] Comment marche un vaccin
+- [ ] Pourquoi l'oignon fait pleurer
+- [ ] Comment un avion tient en l'air
+- [ ] Comment fonctionne le GPS
+- [ ] Pourquoi le café réveille
+- [ ] Comment les oiseaux migrateurs trouvent leur chemin
+- [ ] Pourquoi on a des courbatures
+- [ ] Comment fonctionne une batterie lithium-ion
+- [ ] Pourquoi la mer est salée
+- [ ] Comment se forment les nuages et la pluie
+- [ ] Pourquoi on bâille et pourquoi c'est contagieux
+- [ ] Comment fonctionne un panneau solaire
+- [ ] Comment les vaches digèrent l'herbe
+- [ ] Pourquoi les chats ronronnent
+- [ ] Comment fonctionne internet, d'un clic à une page
+- [ ] Pourquoi les feuilles changent de couleur en automne
+- [ ] Comment fonctionne l'odorat
+- [ ] Pourquoi le pain lève
+- [ ] Comment se forment les arcs-en-ciel
+- [ ] Comment fonctionne le cœur
+- [ ] Pourquoi on a le hoquet
+- [ ] Comment marche un réfrigérateur
+- [ ] Pourquoi les étoiles scintillent
+- [ ] Comment les plantes savent où est le haut
+- [ ] Comment fonctionne l'anesthésie
+- [ ] Pourquoi le chocolat fond dans la bouche mais pas dans la main
+- [ ] Comment les fourmis s'organisent sans chef
+- [ ] Comment fonctionne un four à micro-ondes
+- [ ] Pourquoi on a la chair de poule
+- [ ] Comment se forment les volcans
+- [ ] Comment fonctionne la photosynthèse
+- [ ] Pourquoi certaines personnes détestent la coriandre
+- [ ] Comment fonctionne une intelligence artificielle comme ChatGPT
+- [ ] Pourquoi on a le mal des transports
+- [ ] Comment marche le système immunitaire
+- [ ] Pourquoi les marées montent et descendent
+- [ ] Comment un écran tactile sait où est ton doigt
+- [ ] Pourquoi le piment brûle
+- [ ] Comment les chauves-souris voient dans le noir
+- [ ] Comment se forment les tremblements de terre
+- [ ] Pourquoi on vieillit
+- [ ] Comment fonctionne le Wi-Fi
+- [ ] Pourquoi l'eau bout plus vite en montagne
+- [ ] Comment les arbres communiquent sous terre
+- [ ] Comment fonctionne la vue et les couleurs
+- [ ] Pourquoi on a des allergies
+- [ ] Comment un moteur électrique fait tourner une voiture
+- [ ] Pourquoi le fromage a des trous
+- [ ] Comment les pieuvres changent de couleur
+- [ ] Comment fonctionne une centrale nucléaire
+- [ ] Pourquoi on a peur
+- [ ] Comment se forment les diamants
+- [ ] Pourquoi la glace glisse
+- [ ] Comment fonctionne l'ouïe
+- [ ] Pourquoi le vin vieillit
+- [ ] Comment les baleines chantent et s'entendent de si loin
+- [ ] Comment fonctionne l'ADN
+- [ ] Pourquoi on rougit
+- [ ] Comment marche un appareil photo de téléphone
+- [ ] Pourquoi les ouragans tournent
+- [ ] Comment le cerveau apprend une nouvelle compétence
+- [ ] Pourquoi les bulles de champagne montent
+- [ ] Comment les graines savent quand germer
+- [ ] Comment fonctionne un antibiotique et pourquoi ils deviennent inefficaces
+- [ ] Pourquoi on a des cheveux blancs
+- [ ] Comment fonctionne le chiffrement sur internet
+- [ ] Pourquoi le sommeil est indispensable
+- [ ] Comment se forme un trou noir
+- [ ] Pourquoi on a des crampes
+- [ ] Comment fonctionne une pompe à chaleur
+- [ ] Pourquoi le sucre rend accro
+- [ ] Comment les chiens sentent les maladies
+- [ ] Comment le climat de la Terre se régule
+- [ ] Pourquoi la musique donne des frissons
+- [ ] Comment marche un code-barres et un QR code
+- [ ] Pourquoi le lait tourne
+- [ ] Comment les poissons respirent sous l'eau
+- [ ] Comment fonctionne la douleur
+- [ ] Pourquoi le temps semble passer plus vite en vieillissant
+- [ ] Comment fonctionne un satellite en orbite
+- [ ] Pourquoi on aime l'umami
+- [ ] Comment les abeilles fabriquent le miel
+- [ ] Comment se forme le sol
+- [ ] Pourquoi les éclairs zigzaguent
+- [ ] Comment fonctionne une puce électronique
+- [ ] Pourquoi l'alcool rend ivre et donne la gueule de bois
+- [ ] Comment les vers de terre font vivre un champ
+- [ ] Comment fonctionne le foie
+- [ ] Pourquoi la Lune nous montre toujours la même face
+- [ ] Comment marche un casque à réduction de bruit
+- [ ] Pourquoi on ne peut pas se chatouiller soi-même
+- [ ] Comment les papillons de nuit sont attirés par la lumière
+- [ ] Comment fonctionne le stress
+- [ ] Pourquoi le béton durcit
+- [ ] Comment fonctionne la fermentation
+- [ ] Pourquoi les zèbres ont des rayures
+- [ ] Comment se forme la neige
+- [ ] Comment fonctionne l'équilibre
+- [ ] Pourquoi la tomate est un fruit
+- [ ] Comment marche une éolienne
+- [ ] Pourquoi on a des taches de rousseur
+- [ ] Comment les tortues de mer retrouvent leur plage
+- [ ] Comment fonctionne une vaccination contre la grippe chaque année
+- [ ] Pourquoi le verre est transparent
+- [ ] Comment fonctionne le système digestif
+- [ ] Pourquoi on a des déjà-vu
+- [ ] Comment fonctionne un ordinateur quantique
+- [ ] Pourquoi les pommes brunissent une fois coupées
+- [ ] Comment les plantes carnivores attrapent leurs proies
+- [ ] Comment fonctionne la gravité
+- [ ] Pourquoi on transpire
+- [ ] Comment fonctionne Bluetooth
+- [ ] Pourquoi les moustiques piquent certaines personnes plus que d'autres
+- [ ] Comment se forment les montagnes
+- [ ] Pourquoi le placebo marche
+- [ ] Comment fonctionne une imprimante 3D
+- [ ] Pourquoi la viande change de couleur à la cuisson
+- [ ] Comment les corbeaux résolvent des énigmes
+- [ ] Comment fonctionne le muscle
+- [ ] Pourquoi l'univers est en expansion
+- [ ] Comment fonctionne un frein de voiture
+- [ ] Pourquoi certaines odeurs rappellent des souvenirs
+- [ ] Comment les herbivores ruminants produisent du méthane
+- [ ] Comment fonctionne une pile à combustible
+- [ ] Pourquoi on a des rides
+- [ ] Comment le saumon remonte les rivières
+- [ ] Comment fonctionne la reconnaissance faciale
+- [ ] Pourquoi le soleil brille
+- [ ] Comment fonctionne le rein
+- [ ] Pourquoi on procrastine
+- [ ] Comment les coraux construisent des récifs
+- [ ] Comment fonctionne un radar
+- [ ] Pourquoi le miel ne se périme pas
+- [ ] Comment fonctionne la thermorégulation du corps
+- [ ] Pourquoi les aurores boréales existent
+- [ ] Comment fonctionne une fibre optique
+- [ ] Pourquoi le riz colle
+- [ ] Comment les plantes se défendent contre les insectes
+- [ ] Comment fonctionne la vision nocturne des animaux
+- [ ] Pourquoi on a des cauchemars
+- [ ] Comment fonctionne un moteur à explosion
+- [ ] Pourquoi le citron est acide
+- [ ] Comment les éléphants communiquent par le sol
+- [ ] Comment fonctionne une prise de sang et ce qu'elle mesure
+- [ ] Pourquoi les saisons existent
+- [ ] Comment fonctionne une blockchain
+- [ ] Pourquoi on a soif
+- [ ] Comment les dauphins dorment
+- [ ] Comment se forment les fossiles
+- [ ] Pourquoi le rire est contagieux
+- [ ] Comment fonctionne un avion à réaction
+- [ ] Pourquoi le café sent si bon une fois torréfié
+- [ ] Comment les virus se propagent
+- [ ] Comment fonctionne la mémoire d'un ordinateur
+- [ ] Pourquoi on a un groupe sanguin
+- [ ] Comment les pigeons voyageurs rentrent chez eux
+- [ ] Comment fonctionne la couche d'ozone
+- [ ] Pourquoi on se souvient mal de notre petite enfance
+- [ ] Comment fonctionne un IRM
+- [ ] Pourquoi les avocats noircissent
+- [ ] Comment les tardigrades survivent à presque tout
+- [ ] Comment fonctionne la vision des insectes
+- [ ] Pourquoi on a mal à la tête
+- [ ] Comment fonctionne un barrage hydroélectrique
+- [ ] Pourquoi les bébés pleurent
+- [ ] Comment les champignons poussent
+- [ ] Comment fonctionne la radio
+- [ ] Pourquoi le sel fait fondre la glace
+- [ ] Comment les arbres boivent jusqu'en haut
+- [ ] Comment fonctionne une colle
+- [ ] Pourquoi certaines personnes sont du matin et d'autres du soir
+- [ ] Comment fonctionne la vitesse de la lumière
+- [ ] Pourquoi le poivre fait éternuer
+- [ ] Comment les loups chassent en meute
+- [ ] Comment fonctionne une montre
+- [ ] Pourquoi on a l'onglée
+- [ ] Comment les plantes sentent le toucher
+- [ ] Comment fonctionne un pacemaker
+- [ ] Pourquoi les vagues déferlent
+- [ ] Comment fonctionne l'effet de serre
+- [ ] Pourquoi on a la voix qui mue
+- [ ] Comment les castors construisent des barrages
+- [ ] Comment fonctionne une lentille de contact
+- [ ] Pourquoi le soufflé retombe
+- [ ] Pourquoi on se sent bien après le sport
+- [ ] Comment fonctionne un tunnel sous la mer
+- [ ] Pourquoi l'herbe repousse quand on la tond
+- [ ] Comment fonctionne un code correcteur d'erreurs
+- [ ] Pourquoi certains animaux hibernent
+- [ ] Comment fonctionne l'horloge biologique
+- [ ] Pourquoi la vanille est si chère
+- [ ] Comment se forment les grêlons
+- [ ] Comment fonctionne un traducteur automatique
+- [ ] Pourquoi on oublie ce qu'on venait chercher en entrant dans une pièce

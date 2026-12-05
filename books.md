@@ -1,0 +1,104 @@
+# Books
+
+One per weekday, top to bottom. The daily run checks each line it uses.
+
+- [ ] How to Talk to Anyone — Leila Lowndes
+- [ ] No Rules Rules — Reed Hastings, Erin Meyer
+- [ ] Atomic Habits — James Clear
+- [ ] How to Win Friends and Influence People — Dale Carnegie
+- [ ] Thinking, Fast and Slow — Daniel Kahneman
+- [ ] Never Split the Difference — Chris Voss
+- [ ] The 7 Habits of Highly Effective People — Stephen Covey
+- [ ] Deep Work — Cal Newport
+- [ ] Influence — Robert Cialdini
+- [ ] Mindset — Carol Dweck
+- [ ] The Power of Habit — Charles Duhigg
+- [ ] Crucial Conversations — Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
+- [ ] Getting Things Done — David Allen
+- [ ] Radical Candor — Kim Scott
+- [ ] The Culture Map — Erin Meyer
+- [ ] Man's Search for Meaning — Viktor Frankl
+- [ ] Essentialism — Greg McKeown
+- [ ] The Lean Startup — Eric Ries
+- [ ] Drive — Daniel Pink
+- [ ] Quiet — Susan Cain
+- [ ] Getting to Yes — Roger Fisher, William Ury
+- [ ] Grit — Angela Duckworth
+- [ ] The Four Agreements — Don Miguel Ruiz
+- [ ] Nonviolent Communication — Marshall Rosenberg
+- [ ] Start with Why — Simon Sinek
+- [ ] The Subtle Art of Not Giving a F*ck — Mark Manson
+- [ ] Range — David Epstein
+- [ ] The Psychology of Money — Morgan Housel
+- [ ] Extreme Ownership — Jocko Willink, Leif Babin
+- [ ] The Five Dysfunctions of a Team — Patrick Lencioni
+- [ ] Peak — Anders Ericsson, Robert Pool
+- [ ] Ikigai — Héctor García, Francesc Miralles
+- [ ] Make It Stick — Peter Brown, Henry Roediger, Mark McDaniel
+- [ ] The Charisma Myth — Olivia Fox Cabane
+- [ ] Why We Sleep — Matthew Walker
+- [ ] Antifragile — Nassim Nicholas Taleb
+- [ ] The Effective Executive — Peter Drucker
+- [ ] Thinking in Bets — Annie Duke
+- [ ] Talking to Strangers — Malcolm Gladwell
+- [ ] Outliers — Malcolm Gladwell
+- [ ] Stumbling on Happiness — Daniel Gilbert
+- [ ] The Hard Thing About Hard Things — Ben Horowitz
+- [ ] High Output Management — Andrew Grove
+- [ ] Zero to One — Peter Thiel, Blake Masters
+- [ ] Emotional Intelligence — Daniel Goleman
+- [ ] Four Thousand Weeks — Oliver Burkeman
+- [ ] The Obstacle Is the Way — Ryan Holiday
+- [ ] Meditations — Marcus Aurelius
+- [ ] Indistractable — Nir Eyal
+- [ ] Hooked — Nir Eyal
+- [ ] Made to Stick — Chip Heath, Dan Heath
+- [ ] Switch — Chip Heath, Dan Heath
+- [ ] Decisive — Chip Heath, Dan Heath
+- [ ] The Coaching Habit — Michael Bungay Stanier
+- [ ] Multipliers — Liz Wiseman
+- [ ] Give and Take — Adam Grant
+- [ ] Think Again — Adam Grant
+- [ ] Originals — Adam Grant
+- [ ] Hidden Potential — Adam Grant
+- [ ] So Good They Can't Ignore You — Cal Newport
+- [ ] Digital Minimalism — Cal Newport
+- [ ] Slow Productivity — Cal Newport
+- [ ] The Almanack of Naval Ravikant — Eric Jorgenson
+- [ ] Tiny Habits — BJ Fogg
+- [ ] Flow — Mihaly Csikszentmihalyi
+- [ ] The Happiness Hypothesis — Jonathan Haidt
+- [ ] The Righteous Mind — Jonathan Haidt
+- [ ] Predictably Irrational — Dan Ariely
+- [ ] Nudge — Richard Thaler, Cass Sunstein
+- [ ] Sapiens — Yuval Noah Harari
+- [ ] The Art of War — Sun Tzu
+- [ ] The Lean Product Playbook — Dan Olsen
+- [ ] Inspired — Marty Cagan
+- [ ] The Mom Test — Rob Fitzpatrick
+- [ ] Shoe Dog — Phil Knight
+- [ ] The Ride of a Lifetime — Robert Iger
+- [ ] Creativity, Inc. — Ed Catmull
+- [ ] Powerful — Patty McCord
+- [ ] Measure What Matters — John Doerr
+- [ ] The Goal — Eliyahu Goldratt
+- [ ] The Toyota Way — Jeffrey Liker
+- [ ] Good to Great — Jim Collins
+- [ ] Built to Last — Jim Collins, Jerry Porras
+- [ ] Dare to Lead — Brené Brown
+- [ ] Daring Greatly — Brené Brown
+- [ ] The Body Keeps the Score — Bessel van der Kolk
+- [ ] Atlas of the Heart — Brené Brown
+- [ ] The Courage to Be Disliked — Ichiro Kishimi, Fumitake Koga
+- [ ] Supercommunicators — Charles Duhigg
+- [ ] Smarter Faster Better — Charles Duhigg
+- [ ] The Art of Gathering — Priya Parker
+- [ ] Rest — Alex Soojung-Kim Pang
+- [ ] Building a Second Brain — Tiago Forte
+- [ ] The Laws of Human Nature — Robert Greene
+- [ ] Mastery — Robert Greene
+- [ ] Super Thinking — Gabriel Weinberg, Lauren McCann
+- [ ] Poor Charlie's Almanack — Charlie Munger
+- [ ] The Pragmatic Programmer — David Thomas, Andrew Hunt
+- [ ] Algorithms to Live By — Brian Christian, Tom Griffiths
+- [ ] Mastering Fear — Brandon Webb, John David Mann
