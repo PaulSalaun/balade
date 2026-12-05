@@ -2,7 +2,7 @@
 
 One per weekday, top to bottom. The daily run checks each line it uses.
 
-- [ ] Comment les abeilles communiquent et décident où vivre
+- [x] Comment les abeilles communiquent et décident où vivre
 - [ ] Pourquoi on attrape des coups de soleil
 - [ ] D'où vient le goût des fruits et pourquoi ils mûrissent
 - [ ] Pourquoi le ciel est bleu et le coucher de soleil orange

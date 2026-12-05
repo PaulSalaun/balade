@@ -2,7 +2,7 @@
 
 One per weekday, top to bottom. The daily run checks each line it uses.
 
-- [ ] How to Talk to Anyone — Leila Lowndes
+- [x] How to Talk to Anyone — Leila Lowndes
 - [ ] No Rules Rules — Reed Hastings, Erin Meyer
 - [ ] Atomic Habits — James Clear
 - [ ] How to Win Friends and Influence People — Dale Carnegie
