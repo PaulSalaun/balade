@@ -2,6 +2,7 @@
 import email.utils
 import re
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -13,6 +14,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 EPISODES = ROOT / "episodes"
+BUILD = ROOT / "build"  # rendered mp3s, kept across failed publishes
 SITE_URL = "https://paulsalaun.github.io/balade"
 VOICES = ROOT / "voices"  # <name>.wav reference recording + <name>.txt exact transcript, never committed
 SPEAKERS = ("PAUL", "LOLA")
@@ -135,6 +137,17 @@ def pending(site: Path, today) -> list[Path]:
             if s.stem[:10] >= str(today - timedelta(days=2)) and not (site / "episodes" / f"{s.stem}.mp3").exists()]
 
 
+def cached_render(script: Path) -> Path:
+    """Render into build/ so a failed publish keeps the audio; reuse it unless the script changed since."""
+    out = BUILD / f"{script.stem}.mp3"
+    if out.exists() and out.stat().st_mtime > script.stat().st_mtime:
+        print(f"reusing {out.name}", flush=True)
+    else:
+        print(f"rendering {script.name}", flush=True)
+        render(script, out)
+    return out
+
+
 def publish(scripts: list[Path]) -> None:
     """Render scripts (or every pending one) into the gh-pages content, keep the newest, force-push one commit."""
     git("pull", "-q", "--ff-only")
@@ -149,8 +162,9 @@ def publish(scripts: list[Path]) -> None:
             print("nothing to render")
             return
         for script in scripts:
-            print(f"rendering {script.name}", flush=True)
-            render(script, site / "episodes" / f"{script.stem}.mp3")
+            cached = cached_render(script)
+            (site / "episodes").mkdir(exist_ok=True)
+            shutil.copy(cached, site / "episodes" / cached.name)
         for old in sorted((site / "episodes").glob("*.mp3"), reverse=True)[KEEP:]:
             old.unlink()
         (site / "feed.xml").write_text(feed(site))

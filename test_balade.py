@@ -1,3 +1,4 @@
+import os
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -72,3 +73,20 @@ class FeedTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CachedRenderTest(unittest.TestCase):
+    def test_reuses_audio_until_the_script_changes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            script = Path(tmp) / "2026-12-05-livre.md"
+            script.write_text(SCRIPT)
+            fake = mock.Mock(side_effect=lambda s, out: out.write_bytes(b"mp3"))
+            with mock.patch.object(balade, "BUILD", Path(tmp)), mock.patch.object(balade, "render", fake):
+                balade.cached_render(script)
+                balade.cached_render(script)
+                self.assertEqual(fake.call_count, 1)
+                script.write_text(SCRIPT + "LOLA: Encore.\n")
+                out = Path(tmp) / "2026-12-05-livre.mp3"
+                os.utime(script, (out.stat().st_mtime + 1,) * 2)
+                balade.cached_render(script)
+                self.assertEqual(fake.call_count, 2)
