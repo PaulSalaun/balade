@@ -142,6 +142,8 @@ def publish(scripts: list[Path]) -> None:
         site = Path(tmp)
         if subprocess.run(["git", "fetch", "origin", "gh-pages"], cwd=ROOT).returncode == 0:
             subprocess.run(f"git archive FETCH_HEAD | tar -x -C {tmp}", shell=True, cwd=ROOT, check=True)
+            for stale in site.glob(".index*"):  # committed by mistake by the first publishes
+                stale.unlink()
         scripts = scripts or pending(site, datetime.now(TZ).date())
         if not scripts:
             print("nothing to render")
@@ -154,7 +156,8 @@ def publish(scripts: list[Path]) -> None:
         (site / "feed.xml").write_text(feed(site))
         (site / ".nojekyll").touch()
         # One parentless commit each time, so old mp3s never pile up in the history.
-        index = str(Path(tmp) / ".index")
+        index = str(ROOT / ".git" / "balade-publish-index")  # outside the work tree, or it gets committed
+        Path(index).unlink(missing_ok=True)
         git("--work-tree", tmp, "add", "-A", ".", GIT_INDEX_FILE=index)
         tree = git("write-tree", GIT_INDEX_FILE=index)
         commit = git("commit-tree", tree, "-m", f"Publish {', '.join(s.stem for s in scripts)}")
