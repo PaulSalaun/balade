@@ -5,7 +5,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] Comment les abeilles communiquent et décident où vivre
 - [x] Pourquoi on attrape des coups de soleil
 - [x] D'où vient le goût des fruits et pourquoi ils mûrissent
-- [ ] Pourquoi le ciel est bleu et le coucher de soleil orange
+- [x] Pourquoi le ciel est bleu et le coucher de soleil orange
 - [ ] Comment fonctionne la mémoire
 - [ ] Pourquoi on rêve
 - [ ] Comment marche un vaccin

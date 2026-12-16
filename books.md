@@ -5,7 +5,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] How to Talk to Anyone — Leila Lowndes
 - [x] No Rules Rules — Reed Hastings, Erin Meyer
 - [x] Atomic Habits — James Clear
-- [ ] How to Win Friends and Influence People — Dale Carnegie
+- [x] How to Win Friends and Influence People — Dale Carnegie
 - [ ] Thinking, Fast and Slow — Daniel Kahneman
 - [ ] Never Split the Difference — Chris Voss
 - [ ] The 7 Habits of Highly Effective People — Stephen Covey
