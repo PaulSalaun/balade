@@ -6,7 +6,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] Pourquoi on attrape des coups de soleil
 - [x] D'où vient le goût des fruits et pourquoi ils mûrissent
 - [x] Pourquoi le ciel est bleu et le coucher de soleil orange
-- [ ] Comment fonctionne la mémoire
+- [x] Comment fonctionne la mémoire
 - [ ] Pourquoi on rêve
 - [ ] Comment marche un vaccin
 - [ ] Pourquoi l'oignon fait pleurer
@@ -161,7 +161,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [ ] Comment fonctionne un avion à réaction
 - [ ] Pourquoi le café sent si bon une fois torréfié
 - [ ] Comment les virus se propagent
-- [ ] Comment fonctionne la mémoire d'un ordinateur
+- [x] Comment fonctionne la mémoire d'un ordinateur
 - [ ] Pourquoi on a un groupe sanguin
 - [ ] Comment les pigeons voyageurs rentrent chez eux
 - [ ] Comment fonctionne la couche d'ozone

@@ -6,7 +6,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] No Rules Rules — Reed Hastings, Erin Meyer
 - [x] Atomic Habits — James Clear
 - [x] How to Win Friends and Influence People — Dale Carnegie
-- [ ] Thinking, Fast and Slow — Daniel Kahneman
+- [x] Thinking, Fast and Slow — Daniel Kahneman
 - [ ] Never Split the Difference — Chris Voss
 - [ ] The 7 Habits of Highly Effective People — Stephen Covey
 - [ ] Deep Work — Cal Newport
