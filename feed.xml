@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Balade</title>
+    <link>https://paulsalaun.github.io/balade</link>
+    <description>Un livre et une question de science, chaque matin de semaine.</description>
+    <language>fr</language>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Pourquoi tu oublies où tu as garé ta voiture mais pas ta chanson de collège</title>
+      <description>Paul et Lola suivent un souvenir de sa fabrication à son rangement, et découvrent qu'on ne le retrouve jamais tel qu'il était.</description>
+      <guid isPermaLink="false">2026-12-18-science</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-18-science.mp3" length="6298220" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Pourquoi ton cerveau te ment, et pourquoi c'est normal</title>
+      <description>Paul et Lola explorent Thinking, Fast and Slow de Daniel Kahneman, le livre qui montre comment deux façons de penser se partagent nos décisions de tous les jours.</description>
+      <guid isPermaLink="false">2026-12-18-livre</guid>
+      <pubDate>Thu, 17 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-18-livre.mp3" length="6273644" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Pourquoi le ciel est bleu, et le coucher de soleil orange</title>
+      <description>Paul et Lola suivent un rayon de soleil à travers l'atmosphère pour comprendre pourquoi le ciel change de couleur entre midi et le soir.</description>
+      <guid isPermaLink="false">2026-12-17-science</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-17-science.mp3" length="5606444" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Comment se faire des amis sans passer pour un vendeur de voitures</title>
+      <description>Paul et Lola reviennent sur le classique de Dale Carnegie, publié en mille neuf cent trente-six, et se demandent ce qu'il vaut encore aujourd'hui.</description>
+      <guid isPermaLink="false">2026-12-17-livre</guid>
+      <pubDate>Wed, 16 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-17-livre.mp3" length="7273772" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Pourquoi les fruits mûrissent : le gaz qui fait tout</title>
+      <description>Paul et Lola cherchent pourquoi une banane verte jaunit dans un sac en papier, et découvrent le gaz discret par lequel les fruits se parlent, se sucrent et se parfument.</description>
+      <guid isPermaLink="false">2026-12-16-science</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-16-science.mp3" length="6498476" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Un rien peut tout changer : le pouvoir des petites habitudes</title>
+      <description>Paul et Lola décortiquent « Atomic Habits » de James Clear, le livre qui explique pourquoi de minuscules changements, répétés chaque jour, finissent par transformer une vie.</description>
+      <guid isPermaLink="false">2026-12-16-livre</guid>
+      <pubDate>Tue, 15 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-16-livre.mp3" length="9169580" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Pourquoi on attrape des coups de soleil</title>
+      <description>Paul et Lola suivent un rayon ultraviolet jusqu'à la peau pour comprendre ce qui se passe vraiment dans un coup de soleil, et pourquoi la douleur arrive après coup.</description>
+      <guid isPermaLink="false">2026-12-15-science</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-15-science.mp3" length="7148012" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Netflix : pas de règles, vraiment ?</title>
+      <description>Paul et Lola décortiquent « No Rules Rules », le livre où Reed Hastings et Erin Meyer racontent comment Netflix a supprimé les règles pour miser sur la liberté et la responsabilité.</description>
+      <guid isPermaLink="false">2026-12-15-livre</guid>
+      <pubDate>Mon, 14 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-15-livre.mp3" length="7685420" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Comment les abeilles décident où vivre</title>
+      <description>Paul et Lola suivent un essaim d'abeilles à la recherche d'un nouveau foyer, de la danse frétillante jusqu'à la décision collective.</description>
+      <guid isPermaLink="false">2026-12-05-science</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-05-science.mp3" length="7600556" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Parler à n'importe qui, avec Leil Lowndes</title>
+      <description>Paul et Lola explorent les petites astuces de Leil Lowndes pour engager la conversation, mettre les gens à l'aise et se faire apprécier.</description>
+      <guid isPermaLink="false">2026-12-05-livre</guid>
+      <pubDate>Fri, 04 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-05-livre.mp3" length="7528172" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
