@@ -1,7 +1,7 @@
 # Topics
 
 One per weekday, top to bottom. The evening run checks each line it uses.
-Two cattle and dairy farming topics (New Zealand pasture farming) for one general topic.
+Two cattle and dairy farming topics (compared across New Zealand, France and the world) for one general topic.
 
 - [x] Comment les abeilles communiquent et décident où vivre
 - [x] Pourquoi on attrape des coups de soleil

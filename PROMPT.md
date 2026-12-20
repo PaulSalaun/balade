@@ -18,7 +18,7 @@ later that evening with the hosts' cloned voices.
 
 Use WebSearch (WebFetch is blocked for most sites) to check the book's real key ideas and
 best-known examples, the Māori word's meaning, pronunciation and usage, and the topic's mechanisms,
-figures and, for farming topics, how it is done on New Zealand farms. Use only facts you could
+figures and, for farming topics, how it is done in New Zealand, in France and elsewhere. Use only facts you could
 confirm. If you are unsure of a detail, leave it out rather than invent it.
 
 ## 3. Write the two scripts
@@ -104,10 +104,13 @@ Then quiz each other on the two previous words. Write the word with its macrons 
 
 ### Evening: the topic
 
-For a farming topic (dairy or beef cattle), Paul wants to learn the job of a farmer in New Zealand:
-explain how it works on a real farm, what the farmer does and decides and when in the season,
-the numbers that matter (litres, kilos, hectares, days, dollars), the words farmers use, the
-mistakes beginners make. Ground it in New Zealand pasture-based farming.
+For a farming topic (dairy or beef cattle), Paul wants to learn the job of a farmer: explain how
+it works on a real farm, what the farmer does and decides and when in the season, the numbers that
+matter (litres, kilos, hectares, days, euros or dollars), the words farmers use, the mistakes
+beginners make. Start from New Zealand pasture-based farming, then compare with how it is done in
+France and in at least one other country where it differs a lot (Ireland, the Netherlands, the
+United States, India, Brazil…): herd size, housing or grazing, feed, costs, prices, rules, and why
+each country does it its way. Joe and Piper can each defend a model.
 
 For a general topic: start from an everyday observation, explain the mechanism step by step with
 analogies, give a few striking figures, bust one common misconception, and say what is still

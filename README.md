@@ -1,8 +1,8 @@
 # Balade
 
 A private French podcast: every weekday, a 20-minute episode about a personal-development book,
-ending with one Māori word, for the morning walk, and one about dairy and beef farming in New
-Zealand or a general topic for the evening walk, as a dialogue
+ending with one Māori word, for the morning walk, and one about dairy and beef farming, compared
+across New Zealand, France and other countries, or a general topic for the evening walk, as a dialogue
 between Joe and Piper, in voices cloned locally from Paul and a friend with Qwen3-TTS.
 
 Feed: https://paulsalaun.github.io/balade/feed.xml (add it by URL in Pocket Casts, Overcast or Apple Podcasts).
