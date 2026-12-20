@@ -9,7 +9,7 @@ Two cattle and dairy farming topics (compared across New Zealand, France and the
 - [x] Pourquoi le ciel est bleu et le coucher de soleil orange
 - [x] Comment fonctionne la mémoire
 - [x] Comment fonctionne la mémoire d'un ordinateur
-- [ ] Comment une vache produit du lait, de l'herbe au pis
+- [x] Comment une vache produit du lait, de l'herbe au pis
 - [ ] Pourquoi l'élevage laitier néo-zélandais repose presque entièrement sur le pâturage
 - [ ] Pourquoi on rêve
 - [ ] La vie d'une vache laitière en une année : vêlage, lactation, tarissement

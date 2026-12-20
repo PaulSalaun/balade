@@ -7,7 +7,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] Atomic Habits — James Clear
 - [x] How to Win Friends and Influence People — Dale Carnegie
 - [x] Thinking, Fast and Slow — Daniel Kahneman
-- [ ] Never Split the Difference — Chris Voss
+- [x] Never Split the Difference — Chris Voss
 - [ ] The 7 Habits of Highly Effective People — Stephen Covey
 - [ ] Deep Work — Cal Newport
 - [ ] Influence — Robert Cialdini
