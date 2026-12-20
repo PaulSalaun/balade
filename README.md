@@ -1,16 +1,17 @@
 # Balade
 
-A private French podcast: every weekday, a 20-minute episode about a personal-development book for
-the morning walk and one about an everyday science question for the evening walk, as a dialogue
-between Paul and Lola, in their own voices cloned locally with Qwen3-TTS.
+A private French podcast: every weekday, a 20-minute episode about a personal-development book,
+ending with one Māori word, for the morning walk, and one about dairy and beef farming in New
+Zealand or a general topic for the evening walk, as a dialogue
+between Joe and Piper, in voices cloned locally from Paul and a friend with Qwen3-TTS.
 
 Feed: https://paulsalaun.github.io/balade/feed.xml (add it by URL in Pocket Casts, Overcast or Apple Podcasts).
 
 ## How it runs
 
 1. 18:00 Pacific/Auckland, Sunday to Thursday: a Claude Code cloud scheduled task
-   (`balade-scripts`) follows `PROMPT.md`. It takes the next unchecked line of `books.md` and
-   `topics.md`, researches them, writes tomorrow's `episodes/<date>-livre.md` and
+   (`balade-scripts`) follows `PROMPT.md`. It takes the next unchecked line of `books.md`,
+   `maori.md` and `topics.md`, researches them, writes tomorrow's `episodes/<date>-livre.md` and
    `episodes/<date>-science.md`, checks the lines and pushes to `main`.
 2. 21:00, same days: the launchd agent `launchd/nz.paultech.balade.plist` runs
    `balade.py publish` on the Mac. It pulls, renders every recent script that has no mp3 online
@@ -22,9 +23,9 @@ Episodes are dated the evening before so podcast apps show them, the book on top
 
 ## Voices
 
-`voices/paul.wav` and `voices/lola.wav` (mono 24 kHz, about 30 s each) are the reference recordings,
+`voices/joe.wav` (Paul) and `voices/piper.wav` (mono 24 kHz, 25 to 40 s each) are the reference recordings,
 with their exact Whisper transcripts in `voices/<name>.txt`. They are git-ignored: the repo is
-public and the raw recordings would let anyone clone the voices. Lola agreed to her voice being
+public and the raw recordings would let anyone clone the voices. Both speakers agreed to their voices being
 used here.
 
 Qwen3-TTS (`mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit`, Apache 2.0) clones each reference; each

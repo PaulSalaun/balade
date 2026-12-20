@@ -1,0 +1,105 @@
+# Māori words
+
+One per weekday, at the end of the morning episode, top to bottom. The evening run checks each
+line it uses. Beginner progression: greetings, people, everyday things, then short phrases.
+
+- [ ] kia ora — bonjour, merci, santé
+- [ ] tēnā koe — bonjour (formel, à une personne)
+- [ ] ka kite anō — à bientôt
+- [ ] ka pai — c'est bien, d'accord
+- [ ] āe — oui
+- [ ] kāo — non
+- [ ] kei te pēhea koe? — comment ça va ?
+- [ ] kei te pai — ça va bien
+- [ ] mōrena — bonjour (le matin)
+- [ ] pō mārie — bonne nuit
+- [ ] whānau — la famille élargie
+- [ ] kai — la nourriture, le repas
+- [ ] wai — l'eau
+- [ ] aroha — l'amour, la compassion
+- [ ] whenua — la terre, le pays
+- [ ] marae — le lieu de rassemblement d'une communauté
+- [ ] mana — le prestige, l'autorité
+- [ ] tapu — sacré, interdit
+- [ ] noa — ordinaire, sans restriction
+- [ ] hui — une réunion
+- [ ] mahi — le travail
+- [ ] tamariki — les enfants
+- [ ] kaumātua — un aîné respecté
+- [ ] wahine — une femme
+- [ ] tāne — un homme
+- [ ] hoa — un ami
+- [ ] whare — la maison
+- [ ] kura — l'école
+- [ ] tangata — une personne
+- [ ] tāngata — des personnes
+- [ ] Aotearoa — la Nouvelle-Zélande
+- [ ] Pākehā — un Néo-Zélandais d'origine européenne
+- [ ] te reo Māori — la langue maorie
+- [ ] koha — un don, une contribution
+- [ ] haere mai — bienvenue, viens
+- [ ] haere rā — au revoir (à celui qui part)
+- [ ] e noho rā — au revoir (à celui qui reste)
+- [ ] ngā mihi — merci, salutations (fin de message)
+- [ ] tino pai — très bien
+- [ ] ka mau te wehi — génial, impressionnant
+- [ ] puku — le ventre
+- [ ] moana — la mer, l'océan
+- [ ] maunga — la montagne
+- [ ] awa — la rivière
+- [ ] roto — le lac, l'intérieur
+- [ ] motu — l'île
+- [ ] rangi — le ciel
+- [ ] rā — le soleil, le jour
+- [ ] marama — la lune, le mois
+- [ ] ua — la pluie
+- [ ] hau — le vent
+- [ ] ngahere — la forêt
+- [ ] rākau — l'arbre, le bois
+- [ ] manu — l'oiseau
+- [ ] kau — la vache
+- [ ] hipi — le mouton
+- [ ] kurī — le chien
+- [ ] ngeru — le chat
+- [ ] miraka — le lait
+- [ ] pāmu — la ferme
+- [ ] tahi, rua, toru — un, deux, trois
+- [ ] whā, rima, ono — quatre, cinq, six
+- [ ] whitu, waru, iwa, tekau — sept, huit, neuf, dix
+- [ ] Rāhina — lundi
+- [ ] Rātū — mardi
+- [ ] Rāapa — mercredi
+- [ ] Rāpare — jeudi
+- [ ] Rāmere — vendredi
+- [ ] Rāhoroi, Rātapu — samedi, dimanche
+- [ ] inanahi — hier
+- [ ] āpōpō — demain
+- [ ] ināianei — maintenant
+- [ ] nui — grand, beaucoup
+- [ ] iti — petit
+- [ ] pai — bon
+- [ ] kino — mauvais
+- [ ] hōu — nouveau
+- [ ] tawhito — ancien
+- [ ] wera — chaud
+- [ ] makariri — froid
+- [ ] ko wai tō ingoa? — comment tu t'appelles ?
+- [ ] ko … tōku ingoa — je m'appelle …
+- [ ] nō hea koe? — tu viens d'où ?
+- [ ] nō Wīwī ahau — je viens de France
+- [ ] kei hea? — où est… ?
+- [ ] he aha tēnā? — qu'est-ce que c'est ?
+- [ ] e hia? — combien ?
+- [ ] aroha mai — pardon, désolé
+- [ ] kia kaha — courage, sois fort
+- [ ] kia tūpato — fais attention
+- [ ] taihoa — attends, plus tard
+- [ ] kei te hiakai ahau — j'ai faim
+- [ ] kei te hiainu ahau — j'ai soif
+- [ ] kei te ngenge ahau — je suis fatigué
+- [ ] kei te harikoa ahau — je suis content
+- [ ] he pai ki ahau — j'aime ça
+- [ ] whakapapa — la généalogie, les origines
+- [ ] kaitiakitanga — la protection de la nature, la gestion responsable
+- [ ] manaakitanga — l'hospitalité, le soin des autres
+- [ ] whanaungatanga — le lien, le sentiment d'appartenance

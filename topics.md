@@ -1,52 +1,136 @@
 # Topics
 
-One per weekday, top to bottom. The daily run checks each line it uses.
+One per weekday, top to bottom. The evening run checks each line it uses.
+Two cattle and dairy farming topics (New Zealand pasture farming) for one general topic.
 
 - [x] Comment les abeilles communiquent et décident où vivre
 - [x] Pourquoi on attrape des coups de soleil
 - [x] D'où vient le goût des fruits et pourquoi ils mûrissent
 - [x] Pourquoi le ciel est bleu et le coucher de soleil orange
 - [x] Comment fonctionne la mémoire
+- [x] Comment fonctionne la mémoire d'un ordinateur
+- [ ] Comment une vache produit du lait, de l'herbe au pis
+- [ ] Pourquoi l'élevage laitier néo-zélandais repose presque entièrement sur le pâturage
 - [ ] Pourquoi on rêve
+- [ ] La vie d'une vache laitière en une année : vêlage, lactation, tarissement
+- [ ] Comment fonctionne le rumen, l'usine à fermentation de la vache
 - [ ] Comment marche un vaccin
+- [ ] Pourquoi les vaches sont traites deux fois par jour, et la traite une fois par jour
+- [ ] Comment marche une salle de traite rotative
 - [ ] Pourquoi l'oignon fait pleurer
+- [ ] Le vêlage de printemps : pourquoi toute la Nouvelle-Zélande vêle en même temps
+- [ ] Comment on mesure la quantité d'herbe d'un paddock
 - [ ] Comment un avion tient en l'air
+- [ ] La rotation des pâturages : combien de jours laisser repousser l'herbe
+- [ ] Le ray-grass et le trèfle : le duo qui nourrit le troupeau
 - [ ] Comment fonctionne le GPS
+- [ ] Pourquoi le trèfle fixe l'azote et remplace une partie de l'engrais
+- [ ] Les races laitières : Holstein-Frisonne, Jersey et le croisement Kiwicross
 - [ ] Pourquoi le café réveille
+- [ ] Comment on choisit un taureau grâce à l'indice génétique
+- [ ] L'insémination artificielle : comment on fait naître des veaux sans taureau
 - [ ] Comment les oiseaux migrateurs trouvent leur chemin
+- [ ] Comment détecter les chaleurs d'une vache
+- [ ] Le taux de gestation à six semaines, l'indicateur clé de la reproduction
 - [ ] Pourquoi on a des courbatures
+- [ ] Que deviennent les veaux nés dans une ferme laitière
+- [ ] Élever une génisse jusqu'à son premier vêlage
 - [ ] Comment fonctionne une batterie lithium-ion
+- [ ] La mammite : l'infection du pis et comment la prévenir
+- [ ] Le comptage de cellules somatiques et la qualité du lait
 - [ ] Pourquoi la mer est salée
+- [ ] Les boiteries : pourquoi les pieds des vaches comptent autant
+- [ ] La note d'état corporel : juger si une vache est trop maigre ou trop grasse
 - [ ] Comment se forment les nuages et la pluie
+- [ ] La fièvre de lait et les carences en calcium au vêlage
+- [ ] Le facial eczema, une maladie des vaches propre à la Nouvelle-Zélande
 - [ ] Pourquoi on bâille et pourquoi c'est contagieux
+- [ ] Le ballonnement, ou comment une vache peut gonfler au pâturage
+- [ ] Les solides du lait : pourquoi on paie le lait à la matière grasse et aux protéines
 - [ ] Comment fonctionne un panneau solaire
+- [ ] Comment se fixe le prix du lait payé aux éleveurs
+- [ ] Fonterra et les coopératives laitières : qui possède quoi
 - [ ] Comment les vaches digèrent l'herbe
+- [ ] Le budget d'une ferme laitière : d'où vient l'argent et où il part
+- [ ] Les métiers d'une ferme : sharemilker, contract milker, manager
 - [ ] Pourquoi les chats ronronnent
+- [ ] Comment devenir propriétaire d'une ferme quand on commence comme salarié
+- [ ] L'eau d'abreuvement : combien boit un troupeau et comment on l'achemine
 - [ ] Comment fonctionne internet, d'un clic à une page
+- [ ] L'irrigation des pâturages dans le Canterbury
+- [ ] Les effluents d'élevage : que fait-on du lisier
 - [ ] Pourquoi les feuilles changent de couleur en automne
+- [ ] Le méthane des vaches et les pistes pour le réduire
+- [ ] L'azote, les nappes phréatiques et les rivières néo-zélandaises
 - [ ] Comment fonctionne l'odorat
+- [ ] Les clôtures électriques : comment elles tiennent un troupeau
+- [ ] Les compléments : ensilage, foin, tourteau de palmiste et maïs
 - [ ] Pourquoi le pain lève
+- [ ] Comment on fait de l'ensilage
+- [ ] Gérer le troupeau pendant une sécheresse
 - [ ] Comment se forment les arcs-en-ciel
+- [ ] L'hiver : faire pâturer les cultures fourragères et protéger les sols
+- [ ] Le tarissement : pourquoi on arrête de traire une vache
 - [ ] Comment fonctionne le cœur
+- [ ] Le bien-être animal : ce que regardent les inspecteurs
+- [ ] La lutte contre Mycoplasma bovis en Nouvelle-Zélande
 - [ ] Pourquoi on a le hoquet
+- [ ] La tuberculose bovine et le rôle du possum
+- [ ] La traçabilité des animaux : boucles, puces et registre national
 - [ ] Comment marche un réfrigérateur
+- [ ] Comment on trait un troupeau en moins de deux heures
+- [ ] Les robots de traite : comment une vache se fait traire toute seule
 - [ ] Pourquoi les étoiles scintillent
+- [ ] Le lait cru, la pasteurisation et le lait en poudre
+- [ ] Du lait au beurre, au fromage et à la poudre : la transformation
 - [ ] Comment les plantes savent où est le haut
+- [ ] Pourquoi la Nouvelle-Zélande exporte presque tout son lait
+- [ ] L'élevage bovin pour la viande : naisseur, engraisseur, finisseur
 - [ ] Comment fonctionne l'anesthésie
+- [ ] Les races à viande : Angus, Hereford et leurs croisements
+- [ ] Comment un bœuf est engraissé à l'herbe
 - [ ] Pourquoi le chocolat fond dans la bouche mais pas dans la main
+- [ ] Les ventes aux enchères de bétail : comment se fixe le prix d'une bête
+- [ ] La castration, l'écornage et les gestes de base de l'éleveur
 - [ ] Comment les fourmis s'organisent sans chef
+- [ ] Les chiens de troupeau : comment on les dresse
+- [ ] Le comportement social d'un troupeau de vaches
 - [ ] Comment fonctionne un four à micro-ondes
+- [ ] Ce que voient et entendent les vaches
+- [ ] Comment manipuler le bétail calmement et en sécurité
 - [ ] Pourquoi on a la chair de poule
+- [ ] Les parasites internes des bovins et la résistance aux vermifuges
+- [ ] Les vaccins des veaux et du troupeau
 - [ ] Comment se forment les volcans
+- [ ] Le colostrum : les premières heures d'un veau
+- [ ] L'allaitement des veaux : lait entier, poudre ou tétée
 - [ ] Comment fonctionne la photosynthèse
+- [ ] Le sevrage des veaux
+- [ ] La fertilité des sols : phosphore, potasse et analyses de sol
 - [ ] Pourquoi certaines personnes détestent la coriandre
+- [ ] Le chaulage : pourquoi on met de la chaux sur les prairies
+- [ ] Le renouvellement des prairies : quand ressemer
 - [ ] Comment fonctionne une intelligence artificielle comme ChatGPT
+- [ ] Les mauvaises herbes des pâturages et comment s'en débarrasser
+- [ ] Les arbres et les haies dans une ferme : ombre, abri et biodiversité
 - [ ] Pourquoi on a le mal des transports
+- [ ] Protéger les cours d'eau : clôturer et planter les berges
+- [ ] Les jours de la saison laitière : de juin à mai
 - [ ] Comment marche le système immunitaire
+- [ ] Le recrutement et la main-d'œuvre agricole en Nouvelle-Zélande
+- [ ] La sécurité sur une ferme : quads, tracteurs et accidents
 - [ ] Pourquoi les marées montent et descendent
+- [ ] Les données d'une ferme : ce que mesure un éleveur chaque jour
+- [ ] Comment lire un rapport de production laitière
 - [ ] Comment un écran tactile sait où est ton doigt
+- [ ] L'élevage biologique et l'élevage régénératif
+- [ ] Le lait A2 : ce que ça veut dire vraiment
 - [ ] Pourquoi le piment brûle
+- [ ] L'histoire de l'élevage laitier en Nouvelle-Zélande
+- [ ] Une journée type d'un éleveur laitier au printemps
 - [ ] Comment les chauves-souris voient dans le noir
+- [ ] Une journée type d'un éleveur bovin viande en hiver
+- [ ] Le changement climatique et l'avenir des fermes laitières
 - [ ] Comment se forment les tremblements de terre
 - [ ] Pourquoi on vieillit
 - [ ] Comment fonctionne le Wi-Fi
@@ -161,7 +245,6 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [ ] Comment fonctionne un avion à réaction
 - [ ] Pourquoi le café sent si bon une fois torréfié
 - [ ] Comment les virus se propagent
-- [x] Comment fonctionne la mémoire d'un ordinateur
 - [ ] Pourquoi on a un groupe sanguin
 - [ ] Comment les pigeons voyageurs rentrent chez eux
 - [ ] Comment fonctionne la couche d'ozone

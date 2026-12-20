@@ -17,7 +17,7 @@ EPISODES = ROOT / "episodes"
 BUILD = ROOT / "build"  # rendered mp3s, kept across failed publishes
 SITE_URL = "https://paulsalaun.github.io/balade"
 VOICES = ROOT / "voices"  # <name>.wav reference recording + <name>.txt exact transcript, never committed
-SPEAKERS = ("PAUL", "LOLA")
+SPEAKERS = ("JOE", "PIPER")
 TTS_MODEL = "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit"
 CHUNK = 300  # characters per generation: longer inputs drift or skip words
 CHARS_PER_SECOND = 15  # French speech, to catch takes that run away or come out empty
@@ -42,7 +42,7 @@ def parse(script: str) -> tuple[str, str, list[tuple[str, str]]]:
         elif turns:
             turns[-1] = (turns[-1][0], f"{turns[-1][1]} {line}")
     if not title or not turns:
-        raise ValueError("script needs a '# title' line and at least one 'PAUL:' or 'LOLA:' line")
+        raise ValueError("script needs a '# title' line and at least one 'JOE:' or 'PIPER:' line")
     return title, description, turns
 
 
