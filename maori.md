@@ -4,7 +4,7 @@ One per weekday, at the end of the morning episode, top to bottom. The evening r
 line it uses. Beginner progression: greetings, people, everyday things, then short phrases.
 
 - [x] kia ora — bonjour, merci, santé
-- [ ] tēnā koe — bonjour (formel, à une personne)
+- [x] tēnā koe — bonjour (formel, à une personne)
 - [ ] ka kite anō — à bientôt
 - [ ] ka pai — c'est bien, d'accord
 - [ ] āe — oui
