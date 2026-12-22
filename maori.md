@@ -5,7 +5,7 @@ line it uses. Beginner progression: greetings, people, everyday things, then sho
 
 - [x] kia ora — bonjour, merci, santé
 - [x] tēnā koe — bonjour (formel, à une personne)
-- [ ] ka kite anō — à bientôt
+- [x] ka kite anō — à bientôt
 - [ ] ka pai — c'est bien, d'accord
 - [ ] āe — oui
 - [ ] kāo — non

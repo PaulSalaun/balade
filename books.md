@@ -9,7 +9,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] Thinking, Fast and Slow — Daniel Kahneman
 - [x] Never Split the Difference — Chris Voss
 - [x] The 7 Habits of Highly Effective People — Stephen Covey
-- [ ] Deep Work — Cal Newport
+- [x] Deep Work — Cal Newport
 - [ ] Influence — Robert Cialdini
 - [ ] Mindset — Carol Dweck
 - [ ] The Power of Habit — Charles Duhigg
