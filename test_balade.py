@@ -66,7 +66,7 @@ class FeedTest(unittest.TestCase):
             with mock.patch.object(balade, "EPISODES", scripts):
                 channel = ET.fromstring(balade.feed(site)).find("channel")
         items = channel.findall("item")
-        self.assertEqual([i.findtext("title") for i in items], ["Science", "Livre & idées"])
+        self.assertEqual([i.findtext("title") for i in items], ["Crep - Science", "Aub - Livre & idées"])
         self.assertEqual(items[0].find("enclosure").get("length"), "10")
         self.assertTrue(items[0].find("enclosure").get("url").endswith("/episodes/2026-12-08-science.mp3"))
 

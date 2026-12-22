@@ -105,7 +105,7 @@ def feed(site: Path) -> str:
         published = datetime.combine(datetime.strptime(mp3.stem[:10], "%Y-%m-%d").date(), hour, TZ) - timedelta(days=1)
         url = f"{SITE_URL}/episodes/{mp3.name}"
         items.append(f"""    <item>
-      <title>{escape(title)}</title>
+      <title>{"Crep" if mp3.stem.endswith("science") else "Aub"} - {escape(title)}</title>
       <description>{escape(description)}</description>
       <guid isPermaLink="false">{mp3.stem}</guid>
       <pubDate>{email.utils.format_datetime(published)}</pubDate>
