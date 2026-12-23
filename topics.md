@@ -12,7 +12,7 @@ Two cattle and dairy farming topics (compared across New Zealand, France and the
 - [x] Comment une vache produit du lait, de l'herbe au pis
 - [x] Pourquoi l'élevage laitier néo-zélandais repose presque entièrement sur le pâturage
 - [x] Pourquoi on rêve
-- [ ] La vie d'une vache laitière en une année : vêlage, lactation, tarissement
+- [x] La vie d'une vache laitière en une année : vêlage, lactation, tarissement
 - [ ] Comment fonctionne le rumen, l'usine à fermentation de la vache
 - [ ] Comment marche un vaccin
 - [ ] Pourquoi les vaches sont traites deux fois par jour, et la traite une fois par jour

@@ -10,7 +10,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] Never Split the Difference — Chris Voss
 - [x] The 7 Habits of Highly Effective People — Stephen Covey
 - [x] Deep Work — Cal Newport
-- [ ] Influence — Robert Cialdini
+- [x] Influence — Robert Cialdini
 - [ ] Mindset — Carol Dweck
 - [ ] The Power of Habit — Charles Duhigg
 - [ ] Crucial Conversations — Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
