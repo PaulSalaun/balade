@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Balade</title>
+    <link>https://paulsalaun.github.io/balade</link>
+    <description>Un livre et une question de science, chaque matin de semaine.</description>
+    <language>fr</language>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Crep - Le rumen, l'usine à fermentation de la vache</title>
+      <description>Joe et Piper ouvrent le premier estomac de la vache pour comprendre comment une bête qui mange de l'herbe fabrique du lait, et comment les fermiers néo-zélandais, français et américains nourrissent cette usine.</description>
+      <guid isPermaLink="false">2026-12-25-science</guid>
+      <pubDate>Thu, 24 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-25-science.mp3" length="7769516" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Mindset : et si le talent s'entraînait ?</title>
+      <description>Joe et Piper discutent du livre Mindset de Carol Dweck, de l'esprit figé contre l'esprit de croissance, puis découvrent le mot māori āe.</description>
+      <guid isPermaLink="false">2026-12-25-livre</guid>
+      <pubDate>Thu, 24 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-25-livre.mp3" length="7105964" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - La vie d'une vache laitière en une année</title>
+      <description>Joe et Piper suivent une vache de son vêlage à son tarissement, et comparent le travail de l'éleveur en Nouvelle-Zélande, en France et en Irlande.</description>
+      <guid isPermaLink="false">2026-12-24-science</guid>
+      <pubDate>Wed, 23 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-24-science.mp3" length="6022316" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Influence : les six leviers qui nous font dire oui</title>
+      <description>Joe et Piper se disputent sur le livre de Robert Cialdini consacré à la psychologie de la persuasion, puis apprennent à dire « c'est bien » en māori.</description>
+      <guid isPermaLink="false">2026-12-24-livre</guid>
+      <pubDate>Wed, 23 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-24-livre.mp3" length="6863852" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi on rêve : le grand mystère de la nuit</title>
+      <description>Joe et Piper cherchent à quoi servent les rêves, et découvrent que personne n'est vraiment d'accord.</description>
+      <guid isPermaLink="false">2026-12-23-science</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-23-science.mp3" length="6119660" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Deep Work : le luxe de ne rien interrompre</title>
+      <description>Joe et Piper se chamaillent sur le livre de Cal Newport consacré à la concentration profonde, puis découvrent comment dire à bientôt en māori.</description>
+      <guid isPermaLink="false">2026-12-23-livre</guid>
+      <pubDate>Tue, 22 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-23-livre.mp3" length="6211628" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi les vaches néo-zélandaises vivent dehors</title>
+      <description>Joe et Piper expliquent pourquoi l'élevage laitier néo-zélandais repose sur l'herbe plutôt que sur le maïs et les bâtiments, ce que fait l'éleveur au fil de la saison, et comment la France et les Pays-Bas ont fait d'autres choix.</description>
+      <guid isPermaLink="false">2026-12-22-science</guid>
+      <pubDate>Mon, 21 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-22-science.mp3" length="7304300" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Les sept habitudes : changer de l'intérieur</title>
+      <description>Joe et Piper se disputent gentiment sur le classique de Stephen Covey, et finissent par apprendre une salutation formelle en māori.</description>
+      <guid isPermaLink="false">2026-12-22-livre</guid>
+      <pubDate>Mon, 21 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-22-livre.mp3" length="6549548" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - De l'herbe au pis : l'usine à lait d'une vache néo-zélandaise</title>
+      <description>Joe et Piper suivent un brin d'herbe depuis la parcelle jusqu'au tank à lait, découvrent ce que fait vraiment un éleveur laitier néo-zélandais au fil de la saison, puis comparent avec la France et les Pays-Bas.</description>
+      <guid isPermaLink="false">2026-12-21-science</guid>
+      <pubDate>Sun, 20 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-21-science.mp3" length="9259244" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Ne jamais couper la poire en deux</title>
+      <description>Joe et Piper explorent Never Split the Difference de Chris Voss, le livre d'un ancien négociateur de prises d'otages qui explique pourquoi l'empathie et les bonnes questions battent le compromis, puis découvrent le mot māori du jour : kia ora.</description>
+      <guid isPermaLink="false">2026-12-21-livre</guid>
+      <pubDate>Sun, 20 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-21-livre.mp3" length="6729260" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi tu oublies où tu as garé ta voiture mais pas ta chanson de collège</title>
+      <description>Paul et Lola suivent un souvenir de sa fabrication à son rangement, et découvrent qu'on ne le retrouve jamais tel qu'il était.</description>
+      <guid isPermaLink="false">2026-12-18-science</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-18-science.mp3" length="6298220" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Pourquoi ton cerveau te ment, et pourquoi c'est normal</title>
+      <description>Paul et Lola explorent Thinking, Fast and Slow de Daniel Kahneman, le livre qui montre comment deux façons de penser se partagent nos décisions de tous les jours.</description>
+      <guid isPermaLink="false">2026-12-18-livre</guid>
+      <pubDate>Thu, 17 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-18-livre.mp3" length="6273644" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi le ciel est bleu, et le coucher de soleil orange</title>
+      <description>Paul et Lola suivent un rayon de soleil à travers l'atmosphère pour comprendre pourquoi le ciel change de couleur entre midi et le soir.</description>
+      <guid isPermaLink="false">2026-12-17-science</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-17-science.mp3" length="5606444" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Comment se faire des amis sans passer pour un vendeur de voitures</title>
+      <description>Paul et Lola reviennent sur le classique de Dale Carnegie, publié en mille neuf cent trente-six, et se demandent ce qu'il vaut encore aujourd'hui.</description>
+      <guid isPermaLink="false">2026-12-17-livre</guid>
+      <pubDate>Wed, 16 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-17-livre.mp3" length="7273772" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi les fruits mûrissent : le gaz qui fait tout</title>
+      <description>Paul et Lola cherchent pourquoi une banane verte jaunit dans un sac en papier, et découvrent le gaz discret par lequel les fruits se parlent, se sucrent et se parfument.</description>
+      <guid isPermaLink="false">2026-12-16-science</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-16-science.mp3" length="6498476" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Un rien peut tout changer : le pouvoir des petites habitudes</title>
+      <description>Paul et Lola décortiquent « Atomic Habits » de James Clear, le livre qui explique pourquoi de minuscules changements, répétés chaque jour, finissent par transformer une vie.</description>
+      <guid isPermaLink="false">2026-12-16-livre</guid>
+      <pubDate>Tue, 15 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-16-livre.mp3" length="9169580" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi on attrape des coups de soleil</title>
+      <description>Paul et Lola suivent un rayon ultraviolet jusqu'à la peau pour comprendre ce qui se passe vraiment dans un coup de soleil, et pourquoi la douleur arrive après coup.</description>
+      <guid isPermaLink="false">2026-12-15-science</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-15-science.mp3" length="7148012" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Netflix : pas de règles, vraiment ?</title>
+      <description>Paul et Lola décortiquent « No Rules Rules », le livre où Reed Hastings et Erin Meyer racontent comment Netflix a supprimé les règles pour miser sur la liberté et la responsabilité.</description>
+      <guid isPermaLink="false">2026-12-15-livre</guid>
+      <pubDate>Mon, 14 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-15-livre.mp3" length="7685420" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Comment les abeilles décident où vivre</title>
+      <description>Paul et Lola suivent un essaim d'abeilles à la recherche d'un nouveau foyer, de la danse frétillante jusqu'à la décision collective.</description>
+      <guid isPermaLink="false">2026-12-05-science</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-05-science.mp3" length="7600556" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Parler à n'importe qui, avec Leil Lowndes</title>
+      <description>Paul et Lola explorent les petites astuces de Leil Lowndes pour engager la conversation, mettre les gens à l'aise et se faire apprécier.</description>
+      <guid isPermaLink="false">2026-12-05-livre</guid>
+      <pubDate>Fri, 04 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-05-livre.mp3" length="7528172" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
