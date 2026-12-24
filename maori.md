@@ -7,7 +7,7 @@ line it uses. Beginner progression: greetings, people, everyday things, then sho
 - [x] tēnā koe — bonjour (formel, à une personne)
 - [x] ka kite anō — à bientôt
 - [x] ka pai — c'est bien, d'accord
-- [ ] āe — oui
+- [x] āe — oui
 - [ ] kāo — non
 - [ ] kei te pēhea koe? — comment ça va ?
 - [ ] kei te pai — ça va bien

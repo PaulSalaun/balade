@@ -11,7 +11,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] The 7 Habits of Highly Effective People — Stephen Covey
 - [x] Deep Work — Cal Newport
 - [x] Influence — Robert Cialdini
-- [ ] Mindset — Carol Dweck
+- [x] Mindset — Carol Dweck
 - [ ] The Power of Habit — Charles Duhigg
 - [ ] Crucial Conversations — Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
 - [ ] Getting Things Done — David Allen
