@@ -14,7 +14,7 @@ Two cattle and dairy farming topics (compared across New Zealand, France and the
 - [x] Pourquoi on rêve
 - [x] La vie d'une vache laitière en une année : vêlage, lactation, tarissement
 - [x] Comment fonctionne le rumen, l'usine à fermentation de la vache
-- [ ] Comment marche un vaccin
+- [x] Comment marche un vaccin
 - [ ] Pourquoi les vaches sont traites deux fois par jour, et la traite une fois par jour
 - [ ] Comment marche une salle de traite rotative
 - [ ] Pourquoi l'oignon fait pleurer

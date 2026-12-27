@@ -12,7 +12,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] Deep Work — Cal Newport
 - [x] Influence — Robert Cialdini
 - [x] Mindset — Carol Dweck
-- [ ] The Power of Habit — Charles Duhigg
+- [x] The Power of Habit — Charles Duhigg
 - [ ] Crucial Conversations — Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
 - [ ] Getting Things Done — David Allen
 - [ ] Radical Candor — Kim Scott
