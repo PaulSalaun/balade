@@ -13,7 +13,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] Influence — Robert Cialdini
 - [x] Mindset — Carol Dweck
 - [x] The Power of Habit — Charles Duhigg
-- [ ] Crucial Conversations — Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
+- [x] Crucial Conversations — Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
 - [ ] Getting Things Done — David Allen
 - [ ] Radical Candor — Kim Scott
 - [ ] The Culture Map — Erin Meyer
