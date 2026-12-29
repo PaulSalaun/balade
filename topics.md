@@ -16,7 +16,7 @@ Two cattle and dairy farming topics (compared across New Zealand, France and the
 - [x] Comment fonctionne le rumen, l'usine à fermentation de la vache
 - [x] Comment marche un vaccin
 - [x] Pourquoi les vaches sont traites deux fois par jour, et la traite une fois par jour
-- [ ] Comment marche une salle de traite rotative
+- [x] Comment marche une salle de traite rotative
 - [ ] Pourquoi l'oignon fait pleurer
 - [ ] Le vêlage de printemps : pourquoi toute la Nouvelle-Zélande vêle en même temps
 - [ ] Comment on mesure la quantité d'herbe d'un paddock

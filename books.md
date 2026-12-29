@@ -14,7 +14,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] Mindset — Carol Dweck
 - [x] The Power of Habit — Charles Duhigg
 - [x] Crucial Conversations — Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
-- [ ] Getting Things Done — David Allen
+- [x] Getting Things Done — David Allen
 - [ ] Radical Candor — Kim Scott
 - [ ] The Culture Map — Erin Meyer
 - [ ] Man's Search for Meaning — Viktor Frankl
