@@ -11,7 +11,7 @@ line it uses. Beginner progression: greetings, people, everyday things, then sho
 - [x] kāo — non
 - [x] kei te pēhea koe? — comment ça va ?
 - [x] kei te pai — ça va bien
-- [ ] mōrena — bonjour (le matin)
+- [x] mōrena — bonjour (le matin)
 - [ ] pō mārie — bonne nuit
 - [ ] whānau — la famille élargie
 - [ ] kai — la nourriture, le repas

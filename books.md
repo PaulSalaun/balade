@@ -15,7 +15,7 @@ One per weekday, top to bottom. The daily run checks each line it uses.
 - [x] The Power of Habit — Charles Duhigg
 - [x] Crucial Conversations — Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler
 - [x] Getting Things Done — David Allen
-- [ ] Radical Candor — Kim Scott
+- [x] Radical Candor — Kim Scott
 - [ ] The Culture Map — Erin Meyer
 - [ ] Man's Search for Meaning — Viktor Frankl
 - [ ] Essentialism — Greg McKeown
