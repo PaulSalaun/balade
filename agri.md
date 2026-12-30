@@ -6,7 +6,7 @@ Dairy and beef farming topics, one per episode, top to bottom. The evening run c
 - [x] Pourquoi l'élevage laitier néo-zélandais repose presque entièrement sur le pâturage
 - [x] La vie d'une vache laitière en une année : vêlage, lactation, tarissement
 - [x] Comment fonctionne le rumen, l'usine à fermentation de la vache
-- [ ] Pourquoi les vaches sont traites deux fois par jour, et la traite une fois par jour
+- [x] Pourquoi les vaches sont traites deux fois par jour, et la traite une fois par jour
 - [ ] Comment marche une salle de traite rotative
 - [ ] Le vêlage de printemps : pourquoi toute la Nouvelle-Zélande vêle en même temps
 - [ ] Comment on mesure la quantité d'herbe d'un paddock

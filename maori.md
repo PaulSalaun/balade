@@ -8,7 +8,7 @@ line it uses. Beginner progression: greetings, people, everyday things, then sho
 - [x] ka kite anō — à bientôt
 - [x] ka pai — c'est bien, d'accord
 - [x] āe — oui
-- [ ] kāo — non
+- [x] kāo — non
 - [ ] kei te pēhea koe? — comment ça va ?
 - [ ] kei te pai — ça va bien
 - [ ] mōrena — bonjour (le matin)

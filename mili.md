@@ -2,7 +2,7 @@
 
 Tech ways to earn money on the side, one per episode, top to bottom. The evening run checks each line it uses.
 
-- [ ] Le micro-SaaS : un petit logiciel par abonnement pour une niche
+- [x] Le micro-SaaS : un petit logiciel par abonnement pour une niche
 - [ ] Vendre une extension de navigateur
 - [ ] Les applications mobiles payantes en 2026 : qui gagne vraiment de l'argent
 - [ ] Les templates et kits à vendre : Notion, Figma, code
