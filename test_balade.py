@@ -1,4 +1,5 @@
 import os
+import email.utils
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -69,6 +70,21 @@ class FeedTest(unittest.TestCase):
         self.assertEqual([i.findtext("title") for i in items], ["Crep - Science", "Aub - Livre & idées"])
         self.assertEqual(items[0].find("enclosure").get("length"), "10")
         self.assertTrue(items[0].find("enclosure").get("url").endswith("/episodes/2026-12-08-science.mp3"))
+
+
+    def test_shows_of_a_day_in_listening_order_with_prefixes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            scripts, site = Path(tmp) / "scripts", Path(tmp) / "site"
+            scripts.mkdir()
+            (site / "episodes").mkdir(parents=True)
+            for show in ["mili", "agri", "prod", "opti"]:
+                (scripts / f"2026-12-31-{show}.md").write_text(f"# {show}\nJOE: Salut.\n")
+                (site / "episodes" / f"2026-12-31-{show}.mp3").write_bytes(b"x")
+            with mock.patch.object(balade, "EPISODES", scripts):
+                items = ET.fromstring(balade.feed(site)).find("channel").findall("item")
+        self.assertEqual([i.findtext("title") for i in items], ["OPTI - opti", "PROD - prod", "AGRI - agri", "MILI - mili"])
+        dates = [email.utils.parsedate_to_datetime(i.findtext("pubDate")) for i in items]
+        self.assertEqual(dates, sorted(dates, reverse=True))
 
 
 if __name__ == "__main__":

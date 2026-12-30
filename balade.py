@@ -22,8 +22,10 @@ TTS_MODEL = "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit"
 CHUNK = 300  # characters per generation: longer inputs drift or skip words
 CHARS_PER_SECOND = 15  # French speech, to catch takes that run away or come out empty
 TAKES = 3
-KEEP = 20  # episodes kept online: two weeks of weekdays
+KEEP = 20  # episodes kept online: a week of weekdays
 TZ = ZoneInfo("Pacific/Auckland")
+# Feed prefix per show, in listening order; apps list newest first, so the first show gets the latest time.
+SHOWS = {"opti": "OPTI", "prod": "PROD", "agri": "AGRI", "mili": "MILI", "livre": "Aub", "science": "Crep"}
 
 
 def parse(script: str) -> tuple[str, str, list[tuple[str, str]]]:
@@ -75,6 +77,7 @@ def _say(text: str, speaker: str):
             lang_code="french")])
         if 0.4 * expected < len(audio) / _model().sample_rate < 2.5 * expected:
             return audio
+        print(f"retake: {len(audio) / _model().sample_rate:.0f} s for {expected:.0f} s expected", flush=True)
     return audio  # shortcut: keeps the last odd take, add a Whisper check if listeners hear skips
 
 
@@ -98,14 +101,15 @@ def render(script: Path, out: Path) -> None:
 def feed(site: Path) -> str:
     """RSS for every mp3 in site/episodes, newest first; titles come from the matching script in episodes/."""
     items = []
-    for mp3 in sorted((site / "episodes").glob("*.mp3"), reverse=True):
+    for mp3 in sorted((site / "episodes").glob("*.mp3"), key=lambda f: (f.stem[:10], -list(SHOWS).index(f.stem[11:])),
+                      reverse=True):
         title, description, _ = parse((EPISODES / f"{mp3.stem}.md").read_text())
-        # Out the evening before; the morning book is the newest so apps list it on top.
-        hour = time(21, 0) if mp3.stem.endswith("science") else time(21, 1)
+        show = mp3.stem[11:]
+        hour = time(21, len(SHOWS) - list(SHOWS).index(show))  # out the evening before
         published = datetime.combine(datetime.strptime(mp3.stem[:10], "%Y-%m-%d").date(), hour, TZ) - timedelta(days=1)
         url = f"{SITE_URL}/episodes/{mp3.name}"
         items.append(f"""    <item>
-      <title>{"Crep" if mp3.stem.endswith("science") else "Aub"} - {escape(title)}</title>
+      <title>{SHOWS[show]} - {escape(title)}</title>
       <description>{escape(description)}</description>
       <guid isPermaLink="false">{mp3.stem}</guid>
       <pubDate>{email.utils.format_datetime(published)}</pubDate>

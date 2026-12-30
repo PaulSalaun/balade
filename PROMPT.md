@@ -1,29 +1,36 @@
 # Evening run
 
-You write tomorrow's two episodes of "Balade", a private French podcast that Paul listens to on his
-weekday walks in New Zealand: the book episode on the way to work (7:30), the topic episode on the
-way home (17:00). You only write the scripts and push them to `main`; Paul's Mac renders the audio
-later that evening with the hosts' cloned voices.
+You write tomorrow's four episodes of "Balade", a private French podcast that Paul listens to on his
+weekday walks in New Zealand, two on the way to work and two on the way home. You only write the
+scripts and push them to `main`; Paul's Mac renders the audio later that evening with the hosts'
+cloned voices.
+
+| Show | File | List | Listened |
+|---|---|---|---|
+| OPTI, personal development from a book, then the Māori word | `episodes/<date>-opti.md` | `opti.md`, `maori.md` | morning |
+| PROD, software engineering in production | `episodes/<date>-prod.md` | `prod.md` | morning |
+| AGRI, learning the job of a dairy and beef farmer | `episodes/<date>-agri.md` | `agri.md` | evening |
+| MILI, a tech way to earn money on the side | `episodes/<date>-mili.md` | `mili.md` | evening |
 
 ## 1. Pick the subjects
 
 - Date: tomorrow in Pacific/Auckland (`TZ=Pacific/Auckland date -v+1d +%F 2>/dev/null || TZ=Pacific/Auckland date -d tomorrow +%F`).
-  If `episodes/<date>-livre.md` already exists, stop without changing anything.
-- Book: the first unchecked line (`- [ ]`) of `books.md`.
+  If `episodes/<date>-opti.md` already exists, stop without changing anything.
+- For each show, the first unchecked line (`- [ ]`) of its list.
 - Māori word: the first unchecked line of `maori.md`; the two checked lines just above it are the
   words to revise.
-- Topic: the first unchecked line of `topics.md`.
 
 ## 2. Research
 
 Use WebSearch (WebFetch is blocked for most sites) to check the book's real key ideas and
-best-known examples, the Māori word's meaning, pronunciation and usage, and the topic's mechanisms,
-figures and, for farming topics, how it is done in New Zealand, in France and elsewhere. Use only facts you could
-confirm. If you are unsure of a detail, leave it out rather than invent it.
+best-known examples, the Māori word's meaning, pronunciation and usage, the farming practices and
+figures in New Zealand, France and elsewhere, the tools, concepts and company stories for PROD, and
+the real examples and figures for MILI. Use only facts you could confirm. If you are unsure of a
+detail, leave it out rather than invent it.
 
-## 3. Write the two scripts
+## 3. Write the four scripts
 
-Files: `episodes/<date>-livre.md` and `episodes/<date>-science.md`. Format, exactly:
+Format, exactly:
 
 ```
 # <episode title>
@@ -36,12 +43,12 @@ PIPER: ...
 Every spoken line starts with `JOE:` or `PIPER:`. Nothing else is read aloud, so: no markdown,
 no bullet points, no stage directions, no emojis, no URLs; write numbers the way they are said
 when it helps ("trois cents millions"). Use French words, except: a book's English title, said
-once, and the English term New Zealand farmers actually use, said once after the French one
-("le paddock", "le sharemilker").
+once, the English term New Zealand farmers actually use, said once after the French one
+("le paddock", "le sharemilker"), and a tool or product name.
 
 ### The hosts, and how they talk
 
-Joe and Piper are two friends around thirty with their own podcast. They are not a lecturer and
+Joe and Piper are two friends around thirty with their own podcast; Joe hosts. They are not a lecturer and
 a prompter: they are two people with opinions having a real conversation, and the listener
 overhears it.
 
@@ -86,15 +93,17 @@ of something, a hook from everyday life, never "Bienvenue" or a presentation of 
 never address the listener. End with each host saying what they will keep from the episode, in
 one or two sentences, then a one-line goodbye.
 
-Length: about 3,500 words each (20 minutes of audio).
+Length: about 2,800 words each (12 minutes of audio). Every show is a different conversation:
+never refer to the other episodes of the day.
 
-### Morning: the book, then the Māori word
+### OPTI: the book, then the Māori word
 
-The book: the author and why the book matters, then its 4 to 6 big ideas, each with the book's own
-examples or stories, argued over rather than listed; then what each host will actually try this
-week. Explain in your own words; no quotation longer than one sentence.
+Paul wants to build new good habits and grow as a person. The book: the author and why the book
+matters, then its 3 to 5 big ideas, each with the book's own examples or stories, argued over
+rather than listed; then one concrete exercise each host will try tomorrow, small enough to start
+on the walk. Explain in your own words; no quotation longer than one sentence.
 
-Then, before the goodbye, about 300 words: the word of the day in Māori. Introduce it naturally
+Then, before the goodbye, about 250 words: the word of the day in Māori. Introduce it naturally
 (Joe or Piper heard it at work, on the radio, on a sign). Say the word, then how to pronounce it,
 spelled the French way, syllable by syllable, because the voices read French: Māori vowels sound
 as in Italian or Spanish and are held longer under a macron, "wh" sounds like "f", "ng" like the
@@ -102,22 +111,39 @@ end of "parking", "r" is a light rolled r. Example: "whānau, qui se prononce «
 meaning, one or two real situations where a Kiwi would say it, and one short sentence using it.
 Then quiz each other on the two previous words. Write the word with its macrons in the script.
 
-### Evening: the topic
+### PROD: software engineering in production
 
-For a farming topic (dairy or beef cattle), Paul wants to learn the job of a farmer: explain how
-it works on a real farm, what the farmer does and decides and when in the season, the numbers that
-matter (litres, kilos, hectares, days, euros or dollars), the words farmers use, the mistakes
-beginners make. Start from New Zealand pasture-based farming, then compare with how it is done in
-France and in at least one other country where it differs a lot (Ireland, the Netherlands, the
-United States, India, Brazil…): herd size, housing or grazing, feed, costs, prices, rules, and why
-each country does it its way. Joe and Piper can each defend a model.
+Paul is a software engineer who writes production test software for a hardware factory and the
+cloud services that receive factory and supplier data. He wants to get better at his job through
+other companies' examples, concepts and new tools. Start from a concrete situation an engineer
+recognises (a test bench that fails at 3 a.m., a supplier file that arrives twice), explain the
+concept or tool, tell at least one real company story with what they did and what it cost or
+saved, give the trade-offs and when not to use it, and end with one thing an engineer could try on
+Monday. Talk about public tools, concepts and companies only: never name or guess Paul's employer,
+its products, systems, customers or figures.
 
-For a general topic: start from an everyday observation, explain the mechanism step by step with
-analogies, give a few striking figures, bust one common misconception, and say what is still
-unknown.
+### AGRI: the job of a farmer
+
+Piper is the farmer of the two: she leads this one and knows the trade; Joe asks the questions a
+newcomer would ask, and pushes back. Paul wants to learn the job: explain how it works on a real
+farm, what the farmer does and decides and when in the season, the numbers that matter (litres,
+kilos, hectares, days, euros or dollars), the words farmers use, the mistakes beginners make.
+Start from New Zealand pasture-based farming, then compare with how it is done in France and in at
+least one other country where it differs a lot (Ireland, the Netherlands, the United States,
+India, Brazil…): herd size, housing or grazing, feed, costs, prices, rules, and why each country
+does it its way. Joe and Piper can each defend a model.
+
+### MILI: a tech way to earn money
+
+Joe wants to find a tech side project that could make real money; Piper is the sceptic who has
+seen projects fail. For the idea: what people actually pay for and how much, what Paul would need
+to learn or build, the cost and time to start, two or three real examples with their figures
+(revenue, customers, time it took), the reasons most fail, and a first step for this weekend.
+Grounded, never hype: no promise of easy or quick money, and say clearly when the numbers are rare
+outliers.
 
 ## 4. Record
 
-Check the three lines you used (`- [x]`) in `books.md`, `maori.md` and `topics.md`, then commit
-the two scripts and the three lists with message `Episodes <date>: <book title> / <topic>` and push
-to `main`.
+Check the five lines you used (`- [x]`) in `opti.md`, `maori.md`, `prod.md`, `agri.md` and
+`mili.md`, then commit the four scripts and the five lists with message
+`Episodes <date>: <book> / <prod topic> / <agri topic> / <mili topic>` and push to `main`.

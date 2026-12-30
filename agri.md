@@ -1,0 +1,86 @@
+# AGRI
+
+Dairy and beef farming topics, one per episode, top to bottom. The evening run checks each line it uses.
+
+- [x] Comment une vache produit du lait, de l'herbe au pis
+- [x] Pourquoi l'élevage laitier néo-zélandais repose presque entièrement sur le pâturage
+- [x] La vie d'une vache laitière en une année : vêlage, lactation, tarissement
+- [x] Comment fonctionne le rumen, l'usine à fermentation de la vache
+- [ ] Pourquoi les vaches sont traites deux fois par jour, et la traite une fois par jour
+- [ ] Comment marche une salle de traite rotative
+- [ ] Le vêlage de printemps : pourquoi toute la Nouvelle-Zélande vêle en même temps
+- [ ] Comment on mesure la quantité d'herbe d'un paddock
+- [ ] La rotation des pâturages : combien de jours laisser repousser l'herbe
+- [ ] Le ray-grass et le trèfle : le duo qui nourrit le troupeau
+- [ ] Pourquoi le trèfle fixe l'azote et remplace une partie de l'engrais
+- [ ] Les races laitières : Holstein-Frisonne, Jersey et le croisement Kiwicross
+- [ ] Comment on choisit un taureau grâce à l'indice génétique
+- [ ] L'insémination artificielle : comment on fait naître des veaux sans taureau
+- [ ] Comment détecter les chaleurs d'une vache
+- [ ] Le taux de gestation à six semaines, l'indicateur clé de la reproduction
+- [ ] Que deviennent les veaux nés dans une ferme laitière
+- [ ] Élever une génisse jusqu'à son premier vêlage
+- [ ] La mammite : l'infection du pis et comment la prévenir
+- [ ] Le comptage de cellules somatiques et la qualité du lait
+- [ ] Les boiteries : pourquoi les pieds des vaches comptent autant
+- [ ] La note d'état corporel : juger si une vache est trop maigre ou trop grasse
+- [ ] La fièvre de lait et les carences en calcium au vêlage
+- [ ] Le facial eczema, une maladie des vaches propre à la Nouvelle-Zélande
+- [ ] Le ballonnement, ou comment une vache peut gonfler au pâturage
+- [ ] Les solides du lait : pourquoi on paie le lait à la matière grasse et aux protéines
+- [ ] Comment se fixe le prix du lait payé aux éleveurs
+- [ ] Fonterra et les coopératives laitières : qui possède quoi
+- [ ] Le budget d'une ferme laitière : d'où vient l'argent et où il part
+- [ ] Les métiers d'une ferme : sharemilker, contract milker, manager
+- [ ] Comment devenir propriétaire d'une ferme quand on commence comme salarié
+- [ ] L'eau d'abreuvement : combien boit un troupeau et comment on l'achemine
+- [ ] L'irrigation des pâturages dans le Canterbury
+- [ ] Les effluents d'élevage : que fait-on du lisier
+- [ ] Le méthane des vaches et les pistes pour le réduire
+- [ ] L'azote, les nappes phréatiques et les rivières néo-zélandaises
+- [ ] Les clôtures électriques : comment elles tiennent un troupeau
+- [ ] Les compléments : ensilage, foin, tourteau de palmiste et maïs
+- [ ] Comment on fait de l'ensilage
+- [ ] Gérer le troupeau pendant une sécheresse
+- [ ] L'hiver : faire pâturer les cultures fourragères et protéger les sols
+- [ ] Le tarissement : pourquoi on arrête de traire une vache
+- [ ] Le bien-être animal : ce que regardent les inspecteurs
+- [ ] La lutte contre Mycoplasma bovis en Nouvelle-Zélande
+- [ ] La tuberculose bovine et le rôle du possum
+- [ ] La traçabilité des animaux : boucles, puces et registre national
+- [ ] Comment on trait un troupeau en moins de deux heures
+- [ ] Les robots de traite : comment une vache se fait traire toute seule
+- [ ] Le lait cru, la pasteurisation et le lait en poudre
+- [ ] Du lait au beurre, au fromage et à la poudre : la transformation
+- [ ] Pourquoi la Nouvelle-Zélande exporte presque tout son lait
+- [ ] L'élevage bovin pour la viande : naisseur, engraisseur, finisseur
+- [ ] Les races à viande : Angus, Hereford et leurs croisements
+- [ ] Comment un bœuf est engraissé à l'herbe
+- [ ] Les ventes aux enchères de bétail : comment se fixe le prix d'une bête
+- [ ] La castration, l'écornage et les gestes de base de l'éleveur
+- [ ] Les chiens de troupeau : comment on les dresse
+- [ ] Le comportement social d'un troupeau de vaches
+- [ ] Ce que voient et entendent les vaches
+- [ ] Comment manipuler le bétail calmement et en sécurité
+- [ ] Les parasites internes des bovins et la résistance aux vermifuges
+- [ ] Les vaccins des veaux et du troupeau
+- [ ] Le colostrum : les premières heures d'un veau
+- [ ] L'allaitement des veaux : lait entier, poudre ou tétée
+- [ ] Le sevrage des veaux
+- [ ] La fertilité des sols : phosphore, potasse et analyses de sol
+- [ ] Le chaulage : pourquoi on met de la chaux sur les prairies
+- [ ] Le renouvellement des prairies : quand ressemer
+- [ ] Les mauvaises herbes des pâturages et comment s'en débarrasser
+- [ ] Les arbres et les haies dans une ferme : ombre, abri et biodiversité
+- [ ] Protéger les cours d'eau : clôturer et planter les berges
+- [ ] Les jours de la saison laitière : de juin à mai
+- [ ] Le recrutement et la main-d'œuvre agricole en Nouvelle-Zélande
+- [ ] La sécurité sur une ferme : quads, tracteurs et accidents
+- [ ] Les données d'une ferme : ce que mesure un éleveur chaque jour
+- [ ] Comment lire un rapport de production laitière
+- [ ] L'élevage biologique et l'élevage régénératif
+- [ ] Le lait A2 : ce que ça veut dire vraiment
+- [ ] L'histoire de l'élevage laitier en Nouvelle-Zélande
+- [ ] Une journée type d'un éleveur laitier au printemps
+- [ ] Une journée type d'un éleveur bovin viande en hiver
+- [ ] Le changement climatique et l'avenir des fermes laitières

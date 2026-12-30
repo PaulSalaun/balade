@@ -1,0 +1,44 @@
+# MILI
+
+Tech ways to earn money on the side, one per episode, top to bottom. The evening run checks each line it uses.
+
+- [ ] Le micro-SaaS : un petit logiciel par abonnement pour une niche
+- [ ] Vendre une extension de navigateur
+- [ ] Les applications mobiles payantes en 2026 : qui gagne vraiment de l'argent
+- [ ] Les templates et kits à vendre : Notion, Figma, code
+- [ ] Les API payantes : vendre un service à d'autres développeurs
+- [ ] Le freelance tech : fixer son tarif journalier et trouver ses premiers clients
+- [ ] Créer une formation en ligne sur ce qu'on sait déjà faire
+- [ ] Écrire une newsletter payante sur un sujet technique
+- [ ] YouTube tech : combien rapporte vraiment une chaîne
+- [ ] Les automatisations pour les petites entreprises : vendre des heures gagnées
+- [ ] Les outils internes pour PME : le marché caché des tableurs
+- [ ] Les plugins et extensions : WordPress, Shopify, Figma
+- [ ] Les jeux indépendants : rêve ou business ?
+- [ ] L'open source qui rapporte : sponsors, version pro, support
+- [ ] Les objets connectés pour les agriculteurs : un marché de niche
+- [ ] L'impression 3D comme petite entreprise
+- [ ] Les sites de niche et l'affiliation : est-ce encore possible ?
+- [ ] Construire un produit avec l'IA : les agents et les wrappers, qui survit ?
+- [ ] Racheter un petit site ou un SaaS existant plutôt que partir de zéro
+- [ ] Les marketplaces : mettre en relation deux camps et prendre une commission
+- [ ] Vendre des données ou des tableaux de bord sectoriels
+- [ ] Le conseil en données pour les PME
+- [ ] L'électronique en kit : vendre des cartes et des capteurs
+- [ ] Les applications pour les métiers manuels : artisans, fermes, garages
+- [ ] Les bots et outils pour Slack ou Discord
+- [ ] Construire en public : partager ses revenus pour trouver des clients
+- [ ] Valider une idée avant d'écrire du code : la page d'attente et les préventes
+- [ ] Trouver une idée : les problèmes qu'on rencontre soi-même au travail
+- [ ] Le prix d'un logiciel : pourquoi il faut presque toujours facturer plus
+- [ ] Les premiers cent clients : les canaux qui marchent pour un développeur seul
+- [ ] Le SEO pour développeurs : se faire trouver sans payer de publicité
+- [ ] Les aspects légaux en Nouvelle-Zélande : créer une entreprise, la TVA (GST), les impôts
+- [ ] Garder son emploi et lancer un projet : contrat, propriété intellectuelle, temps
+- [ ] Les revenus passifs : le mythe et la réalité
+- [ ] Les histoires vraies : Pieter Levels et ses dizaines de petits projets
+- [ ] Les histoires vraies : de projet du week-end à rachat à plusieurs millions
+- [ ] Les échecs qui apprennent le plus : pourquoi la plupart des projets meurent
+- [ ] Investir ce qu'on gagne : actions, ETF et intérêts composés
+- [ ] Devenir millionnaire en salarié tech : ce que disent vraiment les chiffres
+- [ ] Les startups et les levées de fonds : quand ça vaut le coup, quand c'est un piège

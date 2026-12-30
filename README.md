@@ -1,21 +1,25 @@
 # Balade
 
-A private French podcast: every weekday, a 20-minute episode about a personal-development book,
-ending with one Māori word, for the morning walk, and one about dairy and beef farming, compared
-across New Zealand, France and other countries, or a general topic for the evening walk, as a dialogue
-between Joe and Piper, in voices cloned locally from Paul and a friend with Qwen3-TTS.
+A private French podcast: every weekday, four 12-minute episodes for two walks, as a dialogue
+between Joe (host) and Piper, in voices cloned locally from Paul and a friend with Qwen3-TTS:
+
+- OPTI: a personal-development book and one habit to try, ending with one Māori word (morning).
+- PROD: software engineering in production, from public tools, concepts and company stories (morning).
+- AGRI: the job of a dairy and beef farmer, compared across New Zealand, France and other countries (evening).
+- MILI: a tech way to earn money on the side, with real figures (evening).
 
 Feed: https://paulsalaun.github.io/balade/feed.xml (add it by URL in Pocket Casts, Overcast or Apple Podcasts).
 
 ## How it runs
 
 1. 18:00 Pacific/Auckland, Sunday to Thursday: a Claude Code cloud scheduled task
-   (`balade-scripts`) follows `PROMPT.md`. It takes the next unchecked line of `books.md`,
-   `maori.md` and `topics.md`, researches them, writes tomorrow's `episodes/<date>-livre.md` and
-   `episodes/<date>-science.md`, checks the lines and pushes to `main`.
+   (`balade-scripts`) follows `PROMPT.md`. It takes the next unchecked line of `opti.md`,
+   `maori.md`, `prod.md`, `agri.md` and `mili.md`, researches them, writes tomorrow's
+   `episodes/<date>-<show>.md`, checks the lines and pushes to `main`. `topics.md` holds the general
+   science topics of the first format, out of the rotation.
 2. 21:00, same days: the launchd agent `launchd/nz.paultech.balade.plist` runs
    `balade.py publish` on the Mac. It pulls, renders every recent script that has no mp3 online
-   (about 20 minutes for two episodes on an M5), keeps the 20 newest episodes, writes `feed.xml`,
+   (about an hour for four episodes on an M5), keeps the 20 newest episodes, writes `feed.xml`,
    and force-pushes a single parentless commit to `gh-pages`, so audio never accumulates in the
    history. GitHub Pages serves that branch. A run missed while the Mac sleeps fires at wake.
 
@@ -50,6 +54,6 @@ Then put the two reference recordings and transcripts in `voices/`. Logs: `~/Lib
 
 ```
 .venv/bin/python balade.py publish            # render every pending script
-.venv/bin/python balade.py publish episodes/<date>-livre.md
+.venv/bin/python balade.py publish episodes/<date>-opti.md
 python3 -m unittest
 ```

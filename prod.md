@@ -1,0 +1,60 @@
+# PROD
+
+Software engineering in production, one topic per episode, top to bottom. The evening run checks each line it uses.
+Public concepts, tools and company stories only: never an employer, its systems, customers or figures.
+
+- [ ] Comment Toyota a inventé le "stop the line" et ce que le logiciel en a retenu
+- [ ] Les logiciels de pilotage de production (MES) : ce qu'ils font, et quand un outil maison vaut mieux
+- [ ] Gammes de fabrication et nomenclatures : comment les usines versionnent ce qu'elles construisent
+- [ ] OpenHTF et les frameworks de test de production : anatomie d'un banc de test
+- [ ] Déployer et mettre à jour un parc de PC en usine : Ansible, Mender, balena
+- [ ] Le contrôle statistique de procédé : Cpk, cartes de contrôle, et les automatiser
+- [ ] Recevoir des fichiers de fournisseurs : URL signées, zone de dépôt S3, validation à l'entrée
+- [ ] Idempotence : rejouer un message ou un fichier sans créer de doublon
+- [ ] Les architectures pilotées par événements : S3, SQS, EventBridge, et leurs pièges
+- [ ] Les lacs de données : partitions Hive, Apache Iceberg, et pourquoi une requête Athena coûte cher
+- [ ] Faire évoluer un schéma de données sans casser les clients
+- [ ] Les tests de contrat entre services : Pact, et pourquoi les tests d'intégration ne suffisent pas
+- [ ] La pyramide des tests revisitée : unitaire, composant, bout en bout
+- [ ] Observabilité : logs, métriques, traces, et OpenTelemetry
+- [ ] Écrire une bonne alerte : symptômes plutôt que causes, et la fatigue des astreintes
+- [ ] Les post-mortems sans reproche : comment Google et Etsy apprennent des pannes
+- [ ] Les SLO et les budgets d'erreur : décider quand ralentir les livraisons
+- [ ] Feature flags : livrer sans activer, et les dangers des flags oubliés
+- [ ] Les déploiements progressifs : canary, blue-green, et retour arrière automatique
+- [ ] Infrastructure as code : Terraform, ses états, et les dérives
+- [ ] Les retries, timeouts et coupe-circuits : comment éviter les pannes en cascade
+- [ ] La panne géante d'AWS us-east-1 et ce qu'elle apprend sur les dépendances
+- [ ] Le bug Knight Capital : 440 millions perdus en 45 minutes à cause d'un déploiement
+- [ ] Comment Cloudflare écrit ses post-mortems publics
+- [ ] Stripe et la culture de l'API : versionner sans jamais casser un client
+- [ ] Les files d'attente et le back-pressure : quand un système reçoit plus qu'il ne peut traiter
+- [ ] Les bases de données : quand choisir DynamoDB, Postgres ou autre chose
+- [ ] Modéliser des données dans DynamoDB : la conception à table unique
+- [ ] Les migrations de base sans interruption de service
+- [ ] Le monolithe modulaire face aux microservices : le retour du balancier
+- [ ] Le Domain-Driven Design expliqué simplement
+- [ ] Les architectures hexagonales : séparer la logique métier de la technique
+- [ ] Le typage en Python : mypy, Pydantic, et attraper les bugs avant l'usine
+- [ ] Kotlin côté serveur : ce qu'il apporte face à Java
+- [ ] Les revues de code efficaces : ce que Google a mesuré
+- [ ] Le trunk-based development et les petites pull requests
+- [ ] Les métriques DORA : mesurer la performance d'une équipe logicielle
+- [ ] La dette technique : la mesurer, la rembourser, la négocier
+- [ ] Écrire une bonne documentation : le système Diátaxis
+- [ ] Les ADR : garder la trace des décisions d'architecture
+- [ ] Sécuriser une API : authentification, clés, OAuth, et les erreurs classiques
+- [ ] Gérer les secrets : coffres, rotation, et ce qui finit dans Git
+- [ ] La chaîne d'approvisionnement logicielle : dépendances, CVE, SBOM
+- [ ] Les interfaces opérateur en usine : concevoir pour quelqu'un qui porte des gants
+- [ ] La traçabilité en fabrication : du numéro de série au lot de composants
+- [ ] L'informatique en périphérie : traiter les données à l'usine plutôt que dans le cloud
+- [ ] Le jumeau numérique : buzzword ou vrai outil ?
+- [ ] La vision par ordinateur pour l'inspection qualité
+- [ ] Les agents IA dans le développement : où ils aident vraiment, où ils trompent
+- [ ] Le test de logiciel embarqué : simulateurs, bancs matériels, et intégration continue
+- [ ] Les mises à jour à distance d'objets connectés : comment ne jamais bloquer un appareil
+- [ ] Le paradoxe de Tesla : automatiser trop tôt une usine
+- [ ] La méthode Shape Up de Basecamp : travailler par cycles de six semaines
+- [ ] Les tableaux de bord qui servent vraiment : moins de graphiques, plus de décisions
+- [ ] Le coût du cloud : FinOps, et comment une facture AWS dérape
