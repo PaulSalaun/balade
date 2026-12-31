@@ -4,7 +4,7 @@ Software engineering in production, one topic per episode, top to bottom. The ev
 Public concepts, tools and company stories only: never an employer, its systems, customers or figures.
 
 - [x] Comment Toyota a inventé le "stop the line" et ce que le logiciel en a retenu
-- [ ] Les logiciels de pilotage de production (MES) : ce qu'ils font, et quand un outil maison vaut mieux
+- [x] Les logiciels de pilotage de production (MES) : ce qu'ils font, et quand un outil maison vaut mieux
 - [ ] Gammes de fabrication et nomenclatures : comment les usines versionnent ce qu'elles construisent
 - [ ] OpenHTF et les frameworks de test de production : anatomie d'un banc de test
 - [ ] Déployer et mettre à jour un parc de PC en usine : Ansible, Mender, balena
