@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Balade</title>
+    <link>https://paulsalaun.github.io/balade</link>
+    <description>Un livre et une question de science, chaque matin de semaine.</description>
+    <language>fr</language>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>OPTI - Quand la conversation devient dangereuse</title>
+      <description>Joe et Piper discutent de Crucial Conversations, le livre qui apprend à parler quand l'enjeu est gros et que les émotions montent, puis apprennent comment demander « comment ça va ? » en māori.</description>
+      <guid isPermaLink="false">2027-01-01-opti</guid>
+      <pubDate>Thu, 31 Dec 2026 21:06:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2027-01-01-opti.mp3" length="5244716" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>PROD - Le logiciel qui sait où est chaque pièce</title>
+      <description>Joe et Piper se demandent ce que fait vraiment un logiciel de pilotage de production dans une usine, ce que les entreprises en ont tiré, et quand il vaut mieux construire le sien.</description>
+      <guid isPermaLink="false">2027-01-01-prod</guid>
+      <pubDate>Thu, 31 Dec 2026 21:05:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2027-01-01-prod.mp3" length="4976876" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>AGRI - Cinquante-quatre places et une plateforme qui tourne</title>
+      <description>Piper explique comment fonctionne une salle de traite rotative en Nouvelle-Zélande, ce que ça change pour le travail de l'éleveur, et comment la France, l'Irlande et les États-Unis traient autrement.</description>
+      <guid isPermaLink="false">2027-01-01-agri</guid>
+      <pubDate>Thu, 31 Dec 2026 21:04:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2027-01-01-agri.mp3" length="5198444" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>MILI - Une petite extension, un vrai revenu ?</title>
+      <description>Joe voudrait vendre une extension de navigateur, Piper a vu trop de projets s'éteindre : ils passent en revue ce que les gens paient, ce que ça rapporte vraiment, et pourquoi presque tout le monde échoue.</description>
+      <guid isPermaLink="false">2027-01-01-mili</guid>
+      <pubDate>Thu, 31 Dec 2026 21:03:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2027-01-01-mili.mp3" length="4960364" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>OPTI - Le piège du biscuit et la boucle de l'habitude</title>
+      <description>Joe et Piper démontent The Power of Habit de Charles Duhigg, choisissent un exercice minuscule pour demain, puis apprennent le mot māori kāo.</description>
+      <guid isPermaLink="false">2026-12-31-opti</guid>
+      <pubDate>Wed, 30 Dec 2026 21:06:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-31-opti.mp3" length="5237228" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>PROD - Tirer la cordelette : arrêter la chaîne quand quelque chose cloche</title>
+      <description>Joe et Hugo racontent comment Toyota a fait de l'arrêt de la chaîne un réflexe d'équipe, et ce que les ingénieurs logiciel en ont gardé, du banc de test à trois heures du matin jusqu'au budget d'erreur.</description>
+      <guid isPermaLink="false">2026-12-31-prod</guid>
+      <pubDate>Wed, 30 Dec 2026 21:05:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-31-prod.mp3" length="5595308" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>AGRI - Une traite ou deux : l'arithmétique du temps d'un éleveur</title>
+      <description>Piper explique pourquoi on trait en général deux fois par jour, ce qui change quand on passe à une seule traite en Nouvelle-Zélande, et comment la France, l'Irlande et les Pays-Bas font autrement.</description>
+      <guid isPermaLink="false">2026-12-31-agri</guid>
+      <pubDate>Wed, 30 Dec 2026 21:04:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-31-agri.mp3" length="5241068" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>MILI - Le micro-logiciel par abonnement : petit, ennuyeux, parfois rentable</title>
+      <description>Joe rêve d'un petit logiciel qui rapporte, Nico, qui en a lancé trois, joue le sceptique : ce que les gens paient vraiment, les exemples réels comme Plausible, les chiffres qui sont des exceptions, et une première étape pour ce week-end.</description>
+      <guid isPermaLink="false">2026-12-31-mili</guid>
+      <pubDate>Wed, 30 Dec 2026 21:03:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-31-mili.mp3" length="5806316" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Mindset : et si le talent s'entraînait ?</title>
+      <description>Joe et Piper discutent du livre Mindset de Carol Dweck, de l'esprit figé contre l'esprit de croissance, puis découvrent le mot māori āe.</description>
+      <guid isPermaLink="false">2026-12-25-livre</guid>
+      <pubDate>Thu, 24 Dec 2026 21:02:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-25-livre.mp3" length="7105964" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Le rumen, l'usine à fermentation de la vache</title>
+      <description>Joe et Piper ouvrent le premier estomac de la vache pour comprendre comment une bête qui mange de l'herbe fabrique du lait, et comment les fermiers néo-zélandais, français et américains nourrissent cette usine.</description>
+      <guid isPermaLink="false">2026-12-25-science</guid>
+      <pubDate>Thu, 24 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-25-science.mp3" length="7769516" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Influence : les six leviers qui nous font dire oui</title>
+      <description>Joe et Piper se disputent sur le livre de Robert Cialdini consacré à la psychologie de la persuasion, puis apprennent à dire « c'est bien » en māori.</description>
+      <guid isPermaLink="false">2026-12-24-livre</guid>
+      <pubDate>Wed, 23 Dec 2026 21:02:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-24-livre.mp3" length="6863852" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - La vie d'une vache laitière en une année</title>
+      <description>Joe et Piper suivent une vache de son vêlage à son tarissement, et comparent le travail de l'éleveur en Nouvelle-Zélande, en France et en Irlande.</description>
+      <guid isPermaLink="false">2026-12-24-science</guid>
+      <pubDate>Wed, 23 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-24-science.mp3" length="6022316" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Deep Work : le luxe de ne rien interrompre</title>
+      <description>Joe et Piper se chamaillent sur le livre de Cal Newport consacré à la concentration profonde, puis découvrent comment dire à bientôt en māori.</description>
+      <guid isPermaLink="false">2026-12-23-livre</guid>
+      <pubDate>Tue, 22 Dec 2026 21:02:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-23-livre.mp3" length="6211628" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi on rêve : le grand mystère de la nuit</title>
+      <description>Joe et Piper cherchent à quoi servent les rêves, et découvrent que personne n'est vraiment d'accord.</description>
+      <guid isPermaLink="false">2026-12-23-science</guid>
+      <pubDate>Tue, 22 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-23-science.mp3" length="6119660" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Les sept habitudes : changer de l'intérieur</title>
+      <description>Joe et Piper se disputent gentiment sur le classique de Stephen Covey, et finissent par apprendre une salutation formelle en māori.</description>
+      <guid isPermaLink="false">2026-12-22-livre</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-22-livre.mp3" length="6549548" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi les vaches néo-zélandaises vivent dehors</title>
+      <description>Joe et Piper expliquent pourquoi l'élevage laitier néo-zélandais repose sur l'herbe plutôt que sur le maïs et les bâtiments, ce que fait l'éleveur au fil de la saison, et comment la France et les Pays-Bas ont fait d'autres choix.</description>
+      <guid isPermaLink="false">2026-12-22-science</guid>
+      <pubDate>Mon, 21 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-22-science.mp3" length="7304300" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Ne jamais couper la poire en deux</title>
+      <description>Joe et Piper explorent Never Split the Difference de Chris Voss, le livre d'un ancien négociateur de prises d'otages qui explique pourquoi l'empathie et les bonnes questions battent le compromis, puis découvrent le mot māori du jour : kia ora.</description>
+      <guid isPermaLink="false">2026-12-21-livre</guid>
+      <pubDate>Sun, 20 Dec 2026 21:02:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-21-livre.mp3" length="6729260" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - De l'herbe au pis : l'usine à lait d'une vache néo-zélandaise</title>
+      <description>Joe et Piper suivent un brin d'herbe depuis la parcelle jusqu'au tank à lait, découvrent ce que fait vraiment un éleveur laitier néo-zélandais au fil de la saison, puis comparent avec la France et les Pays-Bas.</description>
+      <guid isPermaLink="false">2026-12-21-science</guid>
+      <pubDate>Sun, 20 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-21-science.mp3" length="9259244" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Aub - Pourquoi ton cerveau te ment, et pourquoi c'est normal</title>
+      <description>Paul et Lola explorent Thinking, Fast and Slow de Daniel Kahneman, le livre qui montre comment deux façons de penser se partagent nos décisions de tous les jours.</description>
+      <guid isPermaLink="false">2026-12-18-livre</guid>
+      <pubDate>Thu, 17 Dec 2026 21:02:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-18-livre.mp3" length="6273644" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Crep - Pourquoi tu oublies où tu as garé ta voiture mais pas ta chanson de collège</title>
+      <description>Paul et Lola suivent un souvenir de sa fabrication à son rangement, et découvrent qu'on ne le retrouve jamais tel qu'il était.</description>
+      <guid isPermaLink="false">2026-12-18-science</guid>
+      <pubDate>Thu, 17 Dec 2026 21:01:00 +1300</pubDate>
+      <enclosure url="https://paulsalaun.github.io/balade/episodes/2026-12-18-science.mp3" length="6298220" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
