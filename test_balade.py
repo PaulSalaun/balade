@@ -27,6 +27,11 @@ class ParseTest(unittest.TestCase):
                                  ("PIPER", "Bonjour Joe ! Tu vas me parler des abeilles ?"),
                                  ("JOE", "Oui : de leur danse.")])
 
+    def test_every_cast_member_speaks_with_a_voice(self):
+        _, _, turns = balade.parse("# T\n\nJOE: Salut Hugo.\nHUGO: Salut.\nNICO: Et moi ?\n")
+        self.assertEqual([speaker for speaker, _ in turns], ["JOE", "HUGO", "NICO"])
+        self.assertTrue(all(balade.CAST[speaker] for speaker, _ in turns))
+
     def test_rejects_script_without_dialogue(self):
         with self.assertRaises(ValueError):
             balade.parse("# Titre seul\n")

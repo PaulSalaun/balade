@@ -1,9 +1,8 @@
 [project]
 name = "balade"
 version = "0.1.0"
-description = "Daily two-voice French podcast rendered locally with Qwen3-TTS"
+description = "Daily French podcast, voices cloned with Qwen3-TTS on a Modal GPU"
 requires-python = ">=3.13"
 dependencies = [
-    "mlx-audio==0.6.8",
-    "soundfile",
+    "modal>=1.7.1",
 ]

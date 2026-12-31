@@ -7,7 +7,6 @@ import subprocess
 import sys
 import tempfile
 from datetime import datetime, time, timedelta
-from functools import lru_cache
 from pathlib import Path
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
@@ -17,8 +16,8 @@ EPISODES = ROOT / "episodes"
 BUILD = ROOT / "build"  # rendered mp3s, kept across failed publishes
 SITE_URL = "https://paulsalaun.github.io/balade"
 VOICES = ROOT / "voices"  # <name>.wav reference recording + <name>.txt exact transcript, never committed
-SPEAKERS = ("JOE", "PIPER")
-TTS_MODEL = "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit"
+CAST = {"JOE": "joe", "PIPER": "piper", "HUGO": "tom", "NICO": "amine"}  # script speaker -> voices/<name>
+SPEAKERS = tuple(CAST)
 CHUNK = 300  # characters per generation: longer inputs drift or skip words
 CHARS_PER_SECOND = 15  # French speech, to catch takes that run away or come out empty
 TAKES = 3
@@ -44,7 +43,7 @@ def parse(script: str) -> tuple[str, str, list[tuple[str, str]]]:
         elif turns:
             turns[-1] = (turns[-1][0], f"{turns[-1][1]} {line}")
     if not title or not turns:
-        raise ValueError("script needs a '# title' line and at least one 'JOE:' or 'PIPER:' line")
+        raise ValueError(f"script needs a '# title' line and at least one line starting with one of {SPEAKERS}")
     return title, description, turns
 
 
@@ -59,40 +58,13 @@ def chunks(text: str) -> list[str]:
     return pieces
 
 
-@lru_cache
-def _model():
-    from mlx_audio.tts.utils import load_model
-
-    return load_model(TTS_MODEL)
-
-
-def _say(text: str, speaker: str):
-    import numpy as np
-
-    name = speaker.lower()
-    expected = len(text) / CHARS_PER_SECOND
-    for _ in range(TAKES):
-        audio = np.concatenate([np.asarray(r.audio) for r in _model().generate(
-            text, ref_audio=str(VOICES / f"{name}.wav"), ref_text=(VOICES / f"{name}.txt").read_text().strip(),
-            lang_code="french")])
-        if 0.4 * expected < len(audio) / _model().sample_rate < 2.5 * expected:
-            return audio
-        print(f"retake: {len(audio) / _model().sample_rate:.0f} s for {expected:.0f} s expected", flush=True)
-    return audio  # shortcut: keeps the last odd take, add a Whisper check if listeners hear skips
-
-
 def render(script: Path, out: Path) -> None:
-    import numpy as np
-    import soundfile
+    from modal_render import synthesize
 
     _, _, turns = parse(script.read_text())
-    rate = _model().sample_rate
-    gap = np.zeros(int(0.25 * rate), dtype=np.float32)
-    audio = np.concatenate([part for speaker, text in turns for piece in chunks(text)
-                            for part in (_say(piece, speaker).astype(np.float32), gap)])
     with tempfile.TemporaryDirectory() as tmp:
         wav = Path(tmp) / "episode.wav"
-        soundfile.write(wav, audio, rate)
+        wav.write_bytes(synthesize([(CAST[speaker], text) for speaker, text in turns]))
         out.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-ac", "1", "-b:a", "64k", str(out)],
                        check=True)

@@ -1,7 +1,7 @@
 # Balade
 
-A private French podcast: every weekday, four 12-minute episodes for two walks, as a dialogue
-between Joe (host) and Piper, in voices cloned locally from Paul and a friend with Qwen3-TTS:
+A private French podcast: every weekday, four 12-minute episodes for two walks. Joe hosts every
+show with its recurring expert (see `PROMPT.md`), in voices cloned from Paul and friends with Qwen3-TTS:
 
 - OPTI: a personal-development book and one habit to try, ending with one Māori word (morning).
 - PROD: software engineering in production, from public tools, concepts and company stories (morning).
@@ -17,22 +17,24 @@ Feed: https://paulsalaun.github.io/balade/feed.xml (add it by URL in Pocket Cast
    `maori.md`, `prod.md`, `agri.md` and `mili.md`, researches them, writes tomorrow's
    `episodes/<date>-<show>.md`, checks the lines and pushes to `main`. `topics.md` holds the general
    science topics of the first format, out of the rotation.
-2. 21:00, same days: the launchd agent `launchd/nz.paultech.balade.plist` runs
-   `balade.py publish` on the Mac. It pulls, renders every recent script that has no mp3 online
-   (about an hour for four episodes on an M5), keeps the 20 newest episodes, writes `feed.xml`,
+2. `balade.py publish` pulls, renders every recent script that has no mp3 online, generating the
+   voices on a Modal GPU (`modal_render.py`, about 7 minutes per episode, needs `modal setup` once),
+   keeps the 20 newest episodes, writes `feed.xml`,
    and force-pushes a single parentless commit to `gh-pages`, so audio never accumulates in the
-   history. GitHub Pages serves that branch. A run missed while the Mac sleeps fires at wake.
+   history. GitHub Pages serves that branch. It runs by hand for now: the Mac launchd agent
+   `launchd/nz.paultech.balade.plist` is disabled since the switch to Modal (2026-12-31).
 
 Episodes are dated the evening before so podcast apps show them, the book on top.
 
 ## Voices
 
-`voices/joe.wav` (Paul) and `voices/piper.wav` (mono 24 kHz, 25 to 40 s each) are the reference recordings,
-with their exact Whisper transcripts in `voices/<name>.txt`. They are git-ignored: the repo is
-public and the raw recordings would let anyone clone the voices. Both speakers agreed to their voices being
-used here.
+`CAST` in `balade.py` maps each script speaker to a reference recording `voices/<name>.wav` (mono
+24 kHz, 25 to 40 s) with its exact transcript in `voices/<name>.txt`: Joe is Paul, the experts
+Piper, Hugo and Nico are character names for friends' voices. The recordings are git-ignored, since
+the repo is public and they would let anyone clone the voices, and are uploaded to the private Modal
+volume `balade-voices` at each render. Every speaker agreed to their voice being used here.
 
-Qwen3-TTS (`mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit`, Apache 2.0) clones each reference; each
+Qwen3-TTS (`Qwen/Qwen3-TTS-12Hz-1.7B-Base` through `faster-qwen3-tts`, Apache 2.0) clones each reference; each
 turn is generated in pieces of about 300 characters, since longer inputs drift. A take whose
 length is far from what the text implies is regenerated, up to three times.
 
